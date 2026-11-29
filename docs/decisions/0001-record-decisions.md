@@ -13,6 +13,7 @@ the way they are, not just what they are.
 
 We will use short Architecture Decision Records (ADRs) stored in
 `docs/decisions/`. Each file is named `NNNN-short-title.md` and contains:
+
 - **Date** and **Status** (Proposed / Accepted / Superseded / Deprecated)
 - **Context** — why the decision was needed
 - **Decision** — what was decided

@@ -6,6 +6,7 @@ Update it in the same pull request that adds or changes a data file.
 ## Format
 
 Each entry records:
+
 - **Source**: name and URL
 - **Version / date retrieved**: ISO date
 - **Licence**: SPDX identifier or plain description
@@ -20,7 +21,7 @@ Each entry records:
 ### AHA PREVENT Equations (2023)
 
 - **Source**: Khan SS et al. (2023). "Predicting 10-Year Cardiovascular Risk Using PREVENT Equations." *Circulation*. DOI to be confirmed from the primary paper.
-- **Independent reference implementation**: R package `preventr` v1.0.0 (MIT licence). https://cran.r-project.org/web/packages/preventr/
+- **Independent reference implementation**: R package `preventr` v1.0.0 (MIT licence). <https://cran.r-project.org/web/packages/preventr/>
 - **Version / date retrieved**: To be completed in Phase 1.
 - **Licence**: Open publication. `preventr` package is MIT.
 - **Checksum**: N/A (equations, not a file).
@@ -31,18 +32,18 @@ Each entry records:
 
 ### UCI Heart Disease Dataset
 
-- **Source**: Janosi A et al. UCI Machine Learning Repository. https://archive.ics.uci.edu/dataset/45/heart-disease
+- **Source**: Janosi A et al. UCI Machine Learning Repository. <https://archive.ics.uci.edu/dataset/45/heart-disease>
 - **Version / date retrieved**: To be completed before use.
 - **Licence**: CC BY 4.0
 - **Checksum**: To be completed on download.
 - **Use**: Educational model (Phase 5) and ML pipeline tests only. Not for individual risk estimation.
-- **Attribution**: "Janosi, Andras, Steinbrunn, William, Pfisterer, Matthias, and Detrano, Robert. (1988). Heart Disease. UCI Machine Learning Repository. https://doi.org/10.24432/C52P4X"
+- **Attribution**: "Janosi, Andras, Steinbrunn, William, Pfisterer, Matthias, and Detrano, Robert. (1988). Heart Disease. UCI Machine Learning Repository. <https://doi.org/10.24432/C52P4X>"
 
 ---
 
 ### Combined Heart Disease Dataset
 
-- **Source**: IEEE DataPort. https://ieee-dataport.org/open-access/heart-disease-dataset-comprehensive
+- **Source**: IEEE DataPort. <https://ieee-dataport.org/open-access/heart-disease-dataset-comprehensive>
 - **Version / date retrieved**: Not yet downloaded.
 - **Licence**: CC BY 4.0
 - **Checksum**: To be completed on download.
