@@ -1,0 +1,63 @@
+name: Test task
+description: Define testing work for a feature or area
+labels: ["test"]
+body:
+  - type: textarea
+    id: coverage
+    attributes:
+      label: What to cover
+      description: Which behaviour, component or requirement is being tested?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: layer
+    attributes:
+      label: Test layer
+      options:
+        - unit
+        - property-based
+        - mutation
+        - parity
+        - data validation
+        - model quality
+        - component
+        - end to end
+        - accessibility
+        - visual regression
+        - performance
+        - security
+        - exploratory / manual
+    validations:
+      required: true
+
+  - type: textarea
+    id: requirement_ids
+    attributes:
+      label: Requirement IDs covered
+      description: "List the REQ-XXX IDs from docs/traceability.md"
+      placeholder: REQ-001, REQ-005
+
+  - type: textarea
+    id: done_when
+    attributes:
+      label: Done when
+      description: How will we know this test task is complete?
+      value: |
+        - [ ] Tests written and passing in CI
+        - [ ] Traceability table updated
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - area:web
+        - area:engine
+        - area:ml
+        - area:ci
+        - area:docs
+    validations:
+      required: true

@@ -1,0 +1,6 @@
+# CODEOWNERS
+# These owners are requested for review on every pull request.
+# Because required approvals are set to zero (you cannot approve your own PR),
+# this file is a notification list rather than an enforcement gate for now.
+
+* @qasimlak

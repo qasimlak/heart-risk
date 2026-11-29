@@ -1,0 +1,35 @@
+name: Plan change
+description: Propose a change to the roadmap, architecture or working agreement
+labels: ["plan-change"]
+body:
+  - type: textarea
+    id: what_changes
+    attributes:
+      label: What changes
+      description: Describe the proposed change clearly.
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What problem does this solve, or what new information prompted it?
+    validations:
+      required: true
+
+  - type: textarea
+    id: affected
+    attributes:
+      label: What it affects
+      description: Which phases, issues, documents or components are affected?
+    validations:
+      required: true
+
+  - type: textarea
+    id: decision_needed
+    attributes:
+      label: Decision needed from the owner
+      description: What specifically needs to be approved?
+    validations:
+      required: true

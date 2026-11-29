@@ -1,0 +1,106 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+# Cancel older runs of the same branch/PR
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+# Default: read-only. Jobs raise permissions only where needed.
+permissions:
+  contents: read
+
+jobs:
+  # ── Markdown lint ───────────────────────────────────────────────────────────
+  markdown-lint:
+    name: Markdown lint
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Lint markdown
+        uses: DavidAnson/markdownlint-cli2-action@05f32210e84442804257b2a6f20b273450ec8265 # v19.1.0
+        with:
+          globs: "**/*.md"
+          config: |
+            {
+              "default": true,
+              "MD013": false,
+              "MD033": false,
+              "MD041": false
+            }
+
+  # ── Workflow lint (actionlint) ───────────────────────────────────────────────
+  actionlint:
+    name: Actionlint
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Run actionlint
+        uses: rhysd/actionlint@392a594e3f61cb7fcb0e97e4e5a3e94e34e62af2 # v1.7.7
+
+  # ── PR title check (Conventional Commits) ───────────────────────────────────
+  pr-title:
+    name: PR title format
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    if: github.event_name == 'pull_request'
+    steps:
+      - name: Check PR title
+        uses: amannn/action-semantic-pull-request@0723387faaf9b38adef4775cd42cfd5155ed6017 # v5.5.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          types: |
+            feat
+            fix
+            test
+            docs
+            chore
+            refactor
+            perf
+            ci
+            security
+          requireScope: false
+
+  # ── No pickle files ──────────────────────────────────────────────────────────
+  no-pickle:
+    name: No pickle files
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Fail if any .pkl file exists
+        run: |
+          if find . -name "*.pkl" | grep -q .; then
+            echo "ERROR: .pkl files found. Use JSON + checksum instead."
+            find . -name "*.pkl"
+            exit 1
+          fi
+          echo "OK: no .pkl files found."
+
+  # ── Verify placeholder (replaced in Phase 1+) ───────────────────────────────
+  verify:
+    name: Verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Placeholder — passes until app code exists
+        run: |
+          echo "verify placeholder: OK"
+          echo "This job will run 'npm run verify' once the app is bootstrapped in Phase 1."

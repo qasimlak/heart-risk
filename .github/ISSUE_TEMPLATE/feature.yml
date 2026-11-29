@@ -1,0 +1,67 @@
+name: Feature request
+description: Propose a new feature or improvement
+labels: ["feature"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before submitting, check that there is no existing issue for this feature.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What problem does this feature solve? Who is affected?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Describe what you want to build and how it should work.
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance checklist
+      description: How will we know this is done?
+      value: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+
+  - type: input
+    id: requirement_id
+    attributes:
+      label: Requirement ID
+      description: "e.g. REQ-020 — assign the next available ID from docs/traceability.md"
+      placeholder: REQ-0XX
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - area:web
+        - area:engine
+        - area:ml
+        - area:ci
+        - area:docs
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - p1
+        - p2
+        - p3
+        - p0 blocks everything
+    validations:
+      required: true
