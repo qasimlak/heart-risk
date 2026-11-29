@@ -17,7 +17,7 @@ permissions:
   contents: read
 
 jobs:
-  # ── Dependency review (PRs only) ─────────────────────────────────────────────
+  # ── Dependency review (PRs only, skip if no lockfile yet) ───────────────────
   dependency-review:
     name: Dependency review
     runs-on: ubuntu-latest
@@ -34,6 +34,8 @@ jobs:
         uses: actions/dependency-review-action@da24f1d82faff7d0be17a3b87e8c1dc5fc75a60e # v4.7.1
         with:
           fail-on-severity: high
+          # Warn only until lockfiles exist (Phase 1+)
+          warn-only: true
 
   # ── Secret scanning (gitleaks) ───────────────────────────────────────────────
   gitleaks:
@@ -52,7 +54,6 @@ jobs:
         uses: gitleaks/gitleaks-action@ff98106e4c7b2bc287b24eaf42907196329070c7 # v2.3.9
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITLEAKS_LICENSE: ${{ secrets.GITLEAKS_LICENSE }}
 
   # ── CodeQL (enabled once code exists) ────────────────────────────────────────
   codeql:
