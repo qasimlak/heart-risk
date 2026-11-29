@@ -35,7 +35,7 @@ Update this table in the same pull request that adds or changes a test.
 | REQ-020 | Three-step guided assessment with inline help, `inputmode`, unit toggles | `tests/e2e/assessment.spec.ts` | Component / E2E | [ ] Phase 2 |
 | REQ-021 | Result page shows estimate sentence, 100-person icon array, ranked factors | `tests/e2e/result-layout.spec.ts` | Component / E2E | [ ] Phase 2 |
 | REQ-022 | Schema validation (`zod`) on inputs/model JSON; no `dangerouslySetInnerHTML` | `tests/unit/schema.test.ts` | Unit / Static | [ ] Phase 1 |
-| REQ-023 | Light and dark themes using `4`/`8 px` spacing and calm tokens | `tests/visual/themes.spec.ts` | Visual / A11y | [ ] Phase 3 |
+| REQ-023 | Light and dark themes using `4`/`8 px` spacing and calm tokens | `tests/unit/design-tokens.test.ts`, `tests/visual/themes.spec.ts` | Unit / Visual / A11y | [>] Phase 0 tokens |
 | REQ-024 | Mobile-first `360 px` layout without horizontal scroll; self-hosted font | `tests/visual/responsive.spec.ts` | Visual / E2E | [ ] Phase 2 |
 | REQ-025 | Security headers (HSTS, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`) | `tests/security/headers.spec.ts` | Security | [ ] Phase 3 |
 | REQ-026 | Required pages present: Home, Assessment, Result, Method, Privacy, A11y, Terms, 404 | `tests/e2e/navigation.spec.ts` | E2E | [ ] Phase 2 |

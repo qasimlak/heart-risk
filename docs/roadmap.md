@@ -30,7 +30,7 @@ and their current status. It is updated by pull request referencing an issue.
 |---|---|---|---|
 | 0.1 | Repo and folder structure, pinned Node & Python versions | #9 | [x] |
 | 0.2 | `verify` command, blank Next.js app, and CI verify gate | #10 | [x] |
-| 0.3 | Design tokens (calm palette, spacing & type scales) | #11 | [ ] |
+| 0.3 | Design tokens (calm palette, spacing & type scales) | #11 | [x] |
 | 0.4 | Product specification, baseline docs, traceability, and `SOURCES.md` | #8 | [x] |
 | 0.5 | Branch protection on `main` and repository security settings | #6 | [x] |
 
