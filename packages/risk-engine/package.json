@@ -1,0 +1,7 @@
+{
+  "name": "@heart-risk/risk-engine",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Pure TypeScript cardiovascular risk engine"
+}

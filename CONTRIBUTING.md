@@ -12,8 +12,8 @@ Thank you for your interest in this project.
 
 ## Development setup
 
-**Prerequisites**: Node 22+ and Python 3.12+. Exact versions are pinned in
-`.nvmrc` and `.python-version` (added in Phase 1).
+**Prerequisites**: Node 24.11+ and Python 3.14+. Exact versions are pinned in
+`.nvmrc` and `.python-version`.
 
 ```bash
 # Clone

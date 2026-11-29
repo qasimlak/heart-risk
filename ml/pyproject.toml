@@ -1,0 +1,11 @@
+[project]
+name = "heart-risk-ml"
+version = "0.1.0"
+description = "Data validation, reference generation, and JSON model export pipeline for heart-risk"
+requires-python = ">=3.14,<3.15"
+license = { text = "MIT" }
+readme = "data/SOURCES.md"
+dependencies = []
+
+[project.optional-dependencies]
+dev = []
