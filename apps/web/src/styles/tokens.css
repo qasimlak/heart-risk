@@ -1,0 +1,109 @@
+/*
+ * heart-risk design tokens (Phase 0 placeholder foundation).
+ *
+ * Principles:
+ * - Calm neutral surfaces and a single accent colour.
+ * - Red is reserved exclusively for the emergency notice.
+ * - 4 px and 8 px spacing scale, tabular numerals, WCAG 2.2 AA contrast,
+ *   44 px minimum interactive targets, and zero motion under reduced-motion.
+ */
+
+:root {
+  /* Typography */
+  --font-sans:
+    system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.375rem;
+  --font-size-2xl: 1.75rem;
+  --line-height-tight: 1.25;
+  --line-height-base: 1.5;
+
+  /* 4 px and 8 px spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Radii & interaction */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --target-min: 44px;
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 2px;
+  --container-max-width: 720px;
+
+  /* Motion */
+  --motion-duration-fast: 150ms;
+  --motion-easing: ease-out;
+
+  /* Light theme — calm neutrals + single slate-blue accent */
+  --color-bg: #f8fafc;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f1f5f9;
+  --color-border: #cbd5e1;
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+
+  --color-accent: #1d4e89;
+  --color-accent-hover: #163c6a;
+  --color-accent-contrast: #ffffff;
+  --color-focus-ring: #1d4e89;
+
+  /* Red reserved exclusively for emergency notice */
+  --color-emergency-bg: #fef2f2;
+  --color-emergency-border: #b91c1c;
+  --color-emergency-text: #7f1d1d;
+}
+
+[data-theme="dark"] {
+  --color-bg: #0b1120;
+  --color-surface: #111827;
+  --color-surface-subtle: #1e293b;
+  --color-border: #334155;
+  --color-text: #f8fafc;
+  --color-text-muted: #cbd5e1;
+
+  --color-accent: #7cb2f0;
+  --color-accent-hover: #9ec7f5;
+  --color-accent-contrast: #0b1120;
+  --color-focus-ring: #9ec7f5;
+
+  /* Red reserved exclusively for emergency notice */
+  --color-emergency-bg: #450a0a;
+  --color-emergency-border: #f87171;
+  --color-emergency-text: #fee2e2;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --color-bg: #0b1120;
+    --color-surface: #111827;
+    --color-surface-subtle: #1e293b;
+    --color-border: #334155;
+    --color-text: #f8fafc;
+    --color-text-muted: #cbd5e1;
+
+    --color-accent: #7cb2f0;
+    --color-accent-hover: #9ec7f5;
+    --color-accent-contrast: #0b1120;
+    --color-focus-ring: #9ec7f5;
+
+    --color-emergency-bg: #450a0a;
+    --color-emergency-border: #f87171;
+    --color-emergency-text: #fee2e2;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-duration-fast: 0ms;
+  }
+}
