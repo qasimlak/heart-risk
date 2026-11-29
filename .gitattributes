@@ -1,0 +1,32 @@
+# Normalise all text files to LF on commit
+* text=auto eol=lf
+
+# Explicitly declare text files
+*.md        text eol=lf
+*.yml       text eol=lf
+*.yaml      text eol=lf
+*.json      text eol=lf
+*.ts        text eol=lf
+*.tsx       text eol=lf
+*.js        text eol=lf
+*.jsx       text eol=lf
+*.css       text eol=lf
+*.html      text eol=lf
+*.py        text eol=lf
+*.sh        text eol=lf
+*.txt       text eol=lf
+*.toml      text eol=lf
+*.lock      text eol=lf -diff
+
+# Binary files — do not modify
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.ico       binary
+*.woff      binary
+*.woff2     binary
+*.ttf       binary
+*.otf       binary
+*.eot       binary
+*.pkl       binary
