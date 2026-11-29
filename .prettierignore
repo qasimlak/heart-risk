@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+reports/
+ml/.venv/
+.venv/
+package-lock.json
+PRIVATE_NOTES.md
+*.md

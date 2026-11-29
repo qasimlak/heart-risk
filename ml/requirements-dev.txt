@@ -1,1 +1,4 @@
-# Development, lint, and test Python dependencies (pinned in #10 / Phase 1).
+ruff==0.17.6
+mypy==2.4.1
+pytest==9.2.0
+pip-audit==2.10.1

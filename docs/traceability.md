@@ -39,7 +39,7 @@ Update this table in the same pull request that adds or changes a test.
 | REQ-024 | Mobile-first `360 px` layout without horizontal scroll; self-hosted font | `tests/visual/responsive.spec.ts` | Visual / E2E | [ ] Phase 2 |
 | REQ-025 | Security headers (HSTS, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`) | `tests/security/headers.spec.ts` | Security | [ ] Phase 3 |
 | REQ-026 | Required pages present: Home, Assessment, Result, Method, Privacy, A11y, Terms, 404 | `tests/e2e/navigation.spec.ts` | E2E | [ ] Phase 2 |
-| REQ-027 | Single `npm run verify` command executes all local and CI gates | `.github/workflows/ci.yml` (`verify`) | Static / CI | [ ] Phase 0 |
+| REQ-027 | Single `npm run verify` command executes all local and CI gates | `.github/workflows/ci.yml` (`verify`) | Static / CI | [x] Active (Phase 0) |
 | REQ-028 | No personal names or author references in code, copy, docs, or metadata | Review checklist / CI check | Static / Review | [x] Active (Phase 0) |
 
 ---
