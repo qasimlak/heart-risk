@@ -5,6 +5,7 @@
 **Please do not open a public GitHub issue for a security vulnerability.**
 
 Use GitHub's private vulnerability reporting feature:
+
 1. Go to the **Security** tab of this repository.
 2. Click **Report a vulnerability**.
 3. Fill in the details and submit.
