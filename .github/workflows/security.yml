@@ -88,17 +88,17 @@ jobs:
 
       - name: Initialise CodeQL
         if: steps.check.outputs.has_code == 'true'
-        uses: github/codeql-action/init@915412ff23e8b7659517e68b7dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
           languages: ${{ matrix.language }}
           queries: security-extended
 
       - name: Autobuild
         if: steps.check.outputs.has_code == 'true'
-        uses: github/codeql-action/autobuild@915412ff23e8b7659517e68b7dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/autobuild@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
 
       - name: Perform CodeQL analysis
         if: steps.check.outputs.has_code == 'true'
-        uses: github/codeql-action/analyze@915412ff23e8b7659517e68b7dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
           category: "/language:${{ matrix.language }}"
