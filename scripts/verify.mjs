@@ -91,15 +91,22 @@ function main() {
       "-p",
       "packages/model-schema/tsconfig.json",
     ]),
+    runStep("Typecheck (tsc risk-engine)", "node", [
+      "node_modules/typescript/bin/tsc",
+      "--noEmit",
+      "-p",
+      "packages/risk-engine/tsconfig.json",
+    ]),
     runStep("Typecheck (tsc web)", "node", [
       "node_modules/typescript/bin/tsc",
       "--noEmit",
       "-p",
       "apps/web/tsconfig.json",
     ]),
-    runStep("Unit tests (Vitest)", "node", [
+    runStep("Unit tests + coverage (Vitest)", "node", [
       "node_modules/vitest/vitest.mjs",
       "run",
+      "--coverage",
     ]),
     runStep("Python lint (ruff check)", pythonExe, [
       "-m",

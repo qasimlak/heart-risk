@@ -8,6 +8,7 @@
   "include": [
     "vitest.config.mts",
     "tests/**/*.ts",
-    "packages/model-schema/src/**/*.ts"
+    "packages/model-schema/src/**/*.ts",
+    "packages/risk-engine/src/**/*.ts"
   ]
 }

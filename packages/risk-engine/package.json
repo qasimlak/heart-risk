@@ -2,6 +2,20 @@
   "name": "@heart-risk/risk-engine",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "license": "MIT",
-  "description": "Pure TypeScript cardiovascular risk engine"
+  "description": "Pure TypeScript cardiovascular risk engine",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@heart-risk/model-schema": "0.1.0"
+  }
 }
