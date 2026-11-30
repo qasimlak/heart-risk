@@ -61,11 +61,11 @@ and their current status. It is updated by pull request referencing an issue.
 |---|---|---|
 | 2.1 | Guided three-step assessment pages with inline help and unit toggles | [ ] |
 | 2.2 | Result page with 100-person icon array, ranked factors, and eligibility gate | [ ] |
-| 2.3 | Method page (sources, formulas, validation, limitations, changelog) | [ ] |
-| 2.4 | Privacy, Terms and disclaimer, Accessibility, Home, and 404 pages | [ ] |
+| 2.3 | Method page (sources, formulas, validation, limitations, changelog) | [x] |
+| 2.4 | Privacy, Terms and disclaimer, Accessibility, Home, and 404 pages | [x] |
 | 2.5 | Printable summary generated in browser | [ ] |
 | 2.6 | Offline support (service worker) | [ ] |
-| 2.7 | Light and dark themes | [ ] |
+| 2.7 | Light and dark themes | [x] |
 
 ---
 
