@@ -5,14 +5,20 @@ description = "Data validation, reference generation, and JSON model export pipe
 requires-python = ">=3.14,<3.15"
 license = { text = "MIT" }
 readme = "data/SOURCES.md"
-dependencies = []
+dependencies = [
+  "numpy==2.5.5",
+  "pandas==3.1.1",
+  "pandera==0.36.0",
+  "pydantic==2.14.4",
+]
 
 [project.optional-dependencies]
 dev = [
-  "ruff==0.17.6",
+  "hypothesis==6.170.26",
   "mypy==2.4.1",
-  "pytest==9.2.0",
   "pip-audit==2.10.1",
+  "pytest==9.2.0",
+  "ruff==0.17.6",
 ]
 
 [tool.ruff]
@@ -28,6 +34,10 @@ python_version = "3.14"
 strict = true
 warn_unused_configs = true
 mypy_path = "src"
+
+[[tool.mypy.overrides]]
+module = ["pandera", "pandera.*", "pandas", "pandas.*"]
+ignore_missing_imports = true
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]

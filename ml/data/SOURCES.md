@@ -18,15 +18,15 @@ Each entry records:
 
 ## Entries
 
-### AHA PREVENT Equations (2023)
+### AHA PREVENT Equations (2024)
 
-- **Source**: Khan SS et al. (2023). "Predicting 10-Year Cardiovascular Risk Using PREVENT Equations." *Circulation*. DOI to be confirmed from the primary paper.
-- **Independent reference implementation**: R package `preventr` v1.0.0 (MIT licence). <https://cran.r-project.org/web/packages/preventr/>
-- **Version / date retrieved**: To be completed in Phase 1.
-- **Licence**: Open publication. `preventr` package is MIT.
-- **Checksum**: N/A (equations, not a file).
-- **Use**: Version 1 risk engine. Coefficients taken from the primary paper.
-- **Attribution**: Cite the primary paper in the Method page and model card.
+- **Source**: Khan SS, Matsushita K, Sang Y, et al. (2024). "Development and Validation of the American Heart Association's PREVENT Equations." *Circulation*, 149(6):430-449. DOI: `10.1161/CIRCULATIONAHA.123.067626`.
+- **Independent reference implementation**: R package `preventr` `0.12.2` (MIT licence). <https://cran.r-project.org/web/packages/preventr/>
+- **Version / date retrieved**: `preventr` `0.12.2` retrieved `2026-11-30`; exported `prevent-base-v1.0.0.json` (`aha-prevent-base` `1.0.0`).
+- **Licence**: Open publication; `preventr` reference package is MIT.
+- **Checksum**: `prevent-base-v1.0.0.json` file SHA-256 `148ab7b28bb5b317d13675e33e50590b1a3dfef1b620feb5255679e6ac3b29dd` (canonical payload SHA-256 `5f63a9b65a71108df0a28df966e1576701a9530751663104415bda8b6732163f`).
+- **Use**: Version 1 risk engine (10-year and 30-year base models for `total_cvd`, `ascvd`, and `hf`).
+- **Attribution**: Cite the primary paper and note `preventr` verification in the Method page and model card (`ml/models/prevent-base-v1.0.0.model-card.md`).
 
 ---
 
