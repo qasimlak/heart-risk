@@ -1,6 +1,7 @@
 import "@fontsource-variable/inter";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import { ServiceWorkerRegistrar } from "@/components/ServiceWorkerRegistrar";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { EMERGENCY_NOTICE_TEXT } from "@/lib/model-info";
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   },
   description:
     "Privacy-first educational cardiovascular risk estimator running entirely in your browser using AHA PREVENT base equations.",
+  manifest: "/manifest.webmanifest",
 };
 
 export default function RootLayout({
@@ -38,6 +40,7 @@ export default function RootLayout({
           {children}
         </main>
         <SiteFooter />
+        <ServiceWorkerRegistrar />
       </body>
     </html>
   );

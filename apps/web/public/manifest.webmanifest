@@ -1,0 +1,10 @@
+{
+  "name": "heart-risk",
+  "short_name": "heart-risk",
+  "description": "Privacy-first educational cardiovascular risk estimator running in your browser.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1d4e89",
+  "icons": []
+}

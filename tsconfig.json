@@ -11,6 +11,7 @@
   },
   "include": [
     "vitest.config.mts",
+    "playwright.config.ts",
     "tests/**/*.ts",
     "tests/**/*.tsx",
     "packages/model-schema/src/**/*.ts",

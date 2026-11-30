@@ -21,11 +21,13 @@
     "test:coverage": "vitest run --coverage",
     "test:parity": "vitest run tests/parity/prevent-parity.test.ts",
     "test:mutation": "stryker run",
+    "test:e2e": "playwright test",
     "build": "npm run build --workspace=@heart-risk/web",
     "verify": "node scripts/verify.mjs"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
+    "@playwright/test": "1.65.1",
     "@stryker-mutator/core": "10.1.1",
     "@stryker-mutator/vitest-runner": "10.1.1",
     "@testing-library/jest-dom": "8.0.0",
