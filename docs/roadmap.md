@@ -64,7 +64,7 @@ and their current status. It is updated by pull request referencing an issue.
 | 2.3 | Method page (sources, formulas, validation, limitations, changelog) | [x] |
 | 2.4 | Privacy, Terms and disclaimer, Accessibility, Home, and 404 pages | [x] |
 | 2.5 | Printable summary generated in browser | [x] |
-| 2.6 | Offline support (service worker) | [ ] |
+| 2.6 | Offline support (service worker) | [x] |
 | 2.7 | Light and dark themes | [x] |
 
 ---

@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useId, useMemo, useState } from "react";
+import { useId, useMemo, useState, useSyncExternalStore } from "react";
 import {
   PREVENT_LIMITS,
   type CholesterolUnit,
@@ -51,6 +51,8 @@ const STEP_LABELS: Record<WizardStep, string> = {
   3: "Lifestyle and history",
 };
 
+const subscribeNoop = () => () => {};
+
 function formatConvertedNumber(value: number, digits: number): string {
   const rounded = roundHalfUp(value, digits);
   return String(rounded);
@@ -62,6 +64,11 @@ export function AssessmentFlow({
 }: AssessmentFlowProps) {
   const router = useRouter();
   const baseId = useId();
+  const isHydrated = useSyncExternalStore(
+    subscribeNoop,
+    () => true,
+    () => false,
+  );
   const [step, setStep] = useState<WizardStep>(1);
   const [draft, setDraft] = useState<AssessmentFormDraft>(
     INITIAL_ASSESSMENT_DRAFT,
@@ -337,8 +344,10 @@ export function AssessmentFlow({
 
       <form
         className="card stack-lg"
+        data-hydrated={isHydrated ? "true" : "false"}
         onSubmit={(e) => {
           e.preventDefault();
+          if (!isHydrated) return;
           if (step < 3) {
             handleNext();
           } else {
@@ -1102,7 +1111,7 @@ export function AssessmentFlow({
               type="button"
               className="btn btn-secondary"
               onClick={handleBack}
-              disabled={isCalculating}
+              disabled={!isHydrated || isCalculating}
             >
               Back
             </button>
@@ -1110,7 +1119,7 @@ export function AssessmentFlow({
           <button
             type="submit"
             className="btn btn-primary"
-            disabled={isCalculating}
+            disabled={!isHydrated || isCalculating}
           >
             {step < 3
               ? "Continue"

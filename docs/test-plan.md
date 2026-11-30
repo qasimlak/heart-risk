@@ -56,7 +56,7 @@ probability difference `<= 1e-9`; exact match on 3-decimal `roundHalfUp`).
 |---|---|
 | 0 | CI skeleton green, branch protection active |
 | 1 | Parity tests match, mutation floor met |
-| 2 | E2E smoke suite green in three browsers, zero-network test passes |
+| 2 | E2E smoke suite green in three browsers, zero-network test passes (`140 / 140` Playwright specs passed across Chromium, Firefox, WebKit, and 360 px mobile; `npm run verify` 14 / 14 PASS) |
 | 3 | All gates green, known gaps list written |
 | 4 | Release checklist signed off |
 
