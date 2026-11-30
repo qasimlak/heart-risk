@@ -66,6 +66,7 @@ test-results/
 playwright-report/
 blob-report/
 .stryker-tmp/
+mutants/
 reports/
 *.snap.tmp
 

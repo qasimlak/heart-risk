@@ -16,7 +16,7 @@ Update this table in the same pull request that adds or changes a test.
 | REQ-001 | No health input may be sent over the network | `tests/security/no-network-requests.spec.ts` | Security / E2E | [ ] Phase 2 |
 | REQ-002 | Model file is JSON with SHA-256 checksum verified at build time | `tests/unit/model-schema.test.ts`, `tests/unit/model-integrity.test.ts`, `ml/tests/test_export_and_evaluate.py` | Unit / Cross-language | [x] Active (Phase 1) |
 | REQ-003 | No `.pkl` files anywhere in the build output | `.github/workflows/ci.yml` (`no-pickle`) | Static | [x] Active (Phase 0) |
-| REQ-004 | PREVENT equation output matches `preventr` within stated tolerance | `tests/parity/prevent-parity.test.ts` | Parity | [ ] Phase 1 |
+| REQ-004 | PREVENT equation output matches `preventr` within stated tolerance | `tests/parity/prevent-parity.test.ts` | Parity | [x] Active (Phase 1) |
 | REQ-005 | Engine output is always between 0 and 1 | `tests/property/engine-invariants.test.ts`, `tests/unit/risk-engine.test.ts` | Unit / Property | [x] Active (Phase 1) |
 | REQ-006 | Unit conversions round-trip without loss | `tests/property/unit-conversions.test.ts`, `tests/unit/risk-engine.test.ts` | Unit / Property | [x] Active (Phase 1) |
 | REQ-007 | Same input always gives the same output | `tests/property/engine-invariants.test.ts` | Property | [x] Active (Phase 1) |

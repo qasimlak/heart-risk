@@ -15,6 +15,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
   "hypothesis==6.170.26",
+  "mutmut==3.9.0",
   "mypy==2.4.1",
   "pip-audit==2.10.1",
   "pytest==9.2.0",
@@ -42,3 +43,8 @@ ignore_missing_imports = true
 [tool.pytest.ini_options]
 pythonpath = ["src"]
 testpaths = ["tests"]
+
+[tool.mutmut]
+source_paths = ["src/heart_risk_ml"]
+do_not_mutate = ["src/heart_risk_ml/prevent_coefficients.py"]
+pytest_add_cli_args_test_selection = ["tests"]

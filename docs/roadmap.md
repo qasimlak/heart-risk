@@ -45,11 +45,11 @@ and their current status. It is updated by pull request referencing an issue.
 | 1.1 | Risk engine package scaffold (`packages/risk-engine`) | [x] |
 | 1.2 | Shared input & model package schemas (`packages/model-schema`, `zod`) | [x] |
 | 1.3 | PREVENT equation implementation (coefficients from primary paper) | [x] |
-| 1.4 | Reference results generated from R `preventr` and JSON checksum export | [ ] |
+| 1.4 | Reference results generated from R `preventr` and JSON checksum export | [x] |
 | 1.5 | Unit tests - conversions, validators, equation terms, model integrity | [x] |
 | 1.6 | Property-based tests (`fast-check`, Hypothesis) | [x] |
-| 1.7 | Parity tests against `preventr` reference results | [ ] |
-| 1.8 | Mutation testing (Stryker, `mutmut`) - floor confirmed in test plan | [ ] |
+| 1.7 | Parity tests against `preventr` reference results | [x] |
+| 1.8 | Mutation testing (Stryker, `mutmut`) - floor confirmed in test plan | [x] |
 
 ---
 

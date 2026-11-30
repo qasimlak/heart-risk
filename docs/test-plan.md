@@ -26,17 +26,20 @@ It applies from Phase 0 onwards. Layers are added as phases progress.
 
 ## 3. Coverage and mutation floors
 
-To be agreed at the start of Phase 1 and recorded here as a pull request.
-Provisional targets:
+Confirmed in Phase 1:
 
-- Risk engine unit coverage: 90 % line and branch
-- Risk engine mutation score: 80 %
+- Risk engine unit coverage (`packages/risk-engine`): `>= 90%` line and branch (enforced by `vitest run --coverage` inside `npm run verify`; current measured Phase 1 result: `100%` lines, `100%` branches, `100%` functions, `100%` statements).
+- Risk engine mutation score (`packages/risk-engine` via Stryker `npm run test:mutation`): `>= 80%` (current measured Phase 1 result: `94.03%`, `394/419` mutants killed).
+- ML pipeline mutation testing (`ml/src/heart_risk_ml` via `mutmut==3.9.0` configured in `ml/pyproject.toml`): initial baseline run (`473` killed, `2` timeout, `555` survived across `1030` mutants; see Known gaps).
 
 ## 4. Parity tolerance
 
-The TypeScript engine must match the R `preventr` reference implementation
-within an absolute difference of 0.0001 on the output probability for all
-generated test cases. The tolerance and test-case count are confirmed in Phase 1.
+The TypeScript engine matches the R `preventr` (`0.12.2`) reference implementation
+within an absolute difference of `0.0001` on the output probability across `240`
+generated test vectors (`720` outcomes covering `10yr` and `30yr`, `total_cvd`,
+`ascvd`, and `hf`, female and male, `mg/dL` and `mmol/L`, and spline/age edge
+bounds) verified in `tests/parity/prevent-parity.test.ts` (observed max unrounded
+probability difference `<= 1e-9`; exact match on 3-decimal `roundHalfUp`).
 
 ## 5. Environments
 
@@ -59,7 +62,10 @@ generated test cases. The tolerance and test-case count are confirmed in Phase 1
 
 ## 7. Known gaps
 
-*To be populated as testing proceeds. Each gap states what is not tested and why.*
+1. **Python ML pipeline `mutmut` score below 80%:** Initial `mutmut 3.9.0` baseline across `ml/src/heart_risk_ml` (`prevent_coefficients.py` excluded as constant lookup table) scored `473` killed and `2` timeouts vs `555` survived (`1030` total), largely due to unasserted Markdown model card prose in `export_prevent.py` and unexercised negative error-message branches in `split.py` and `evaluate.py`.
+2. **Mutation testing cadence:** `npm run test:mutation` (Stryker, ~2 min) and `mutmut run` (~9 min on Windows) run manually / per milestone gate rather than inside `npm run verify` on every commit; `npm run verify` enforces `>= 90%` coverage and all `240` R `preventr` parity cases on every PR.
+3. **Scope of V1 PREVENT model:** Optional UACR, HbA1c, and ZIP-code SDI predictors are out of scope for Version 1 (`docs/product-spec.md`).
+4. **Dev-only npm advisories:** `npm audit --omit=dev` reports `0` runtime vulnerabilities; `@stryker-mutator/core` pulls in 5 moderate upstream dev-only advisories (`minimatch`, `qs`), none bundled into the web app.
 
 ---
 

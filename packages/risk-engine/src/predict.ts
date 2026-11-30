@@ -107,13 +107,9 @@ export function logisticProbability(logOdds: number): number {
   if (!Number.isFinite(logOdds)) {
     throw new RangeError(`logOdds must be finite; received ${String(logOdds)}`);
   }
-  const prob =
-    logOdds <= 0
-      ? Math.exp(logOdds) / (1 + Math.exp(logOdds))
-      : 1 / (1 + Math.exp(-logOdds));
-  if (prob < 0) return 0;
-  if (prob > 1) return 1;
-  return prob;
+  return logOdds <= 0
+    ? Math.exp(logOdds) / (1 + Math.exp(logOdds))
+    : 1 / (1 + Math.exp(-logOdds));
 }
 
 export function computePreventTerms(
@@ -232,7 +228,7 @@ function evaluateRawLogOdds(
   for (const key of BASE_TERM_KEYS) {
     sum += terms[key] * coeffs[key];
   }
-  sum += (terms.ageSquared ?? 0) * coeffs.ageSquared;
+  sum += terms.age * terms.age * coeffs.ageSquared;
   return sum;
 }
 
@@ -263,8 +259,6 @@ const FACTOR_SPECS: ReadonlyArray<FactorSpec> = [
     toReference: (input, c) => ({
       ...input,
       totalCholesterolMmolL: input.hdlCholesterolMmolL + c.nonHdlMmolCenter,
-      totalCholesterolMgDl:
-        (input.hdlCholesterolMmolL + c.nonHdlMmolCenter) / c.cholMgDlToMmol,
     }),
   },
   {
@@ -276,13 +270,10 @@ const FACTOR_SPECS: ReadonlyArray<FactorSpec> = [
       const currentNonHdlMmol =
         input.totalCholesterolMmolL - input.hdlCholesterolMmolL;
       const refHdlMmol = c.hdlMmolCenter;
-      const refTotalMmol = currentNonHdlMmol + refHdlMmol;
       return {
         ...input,
         hdlCholesterolMmolL: refHdlMmol,
-        totalCholesterolMmolL: refTotalMmol,
-        hdlCholesterolMgDl: refHdlMmol / c.cholMgDlToMmol,
-        totalCholesterolMgDl: refTotalMmol / c.cholMgDlToMmol,
+        totalCholesterolMmolL: currentNonHdlMmol + refHdlMmol,
       };
     },
   },
