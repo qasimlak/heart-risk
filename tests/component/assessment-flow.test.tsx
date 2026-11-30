@@ -6,7 +6,10 @@ import { cleanup, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { AssessmentFlow } from "@/components/AssessmentFlow";
-import { readStoredAssessment } from "@/lib/assessment-session";
+import {
+  clearStoredAssessment,
+  readStoredAssessment,
+} from "@/lib/assessment-session";
 import { MODEL_INFO } from "@/lib/model-info";
 import { loadVerifiedModelPackage } from "../../packages/risk-engine/src/index.js";
 
@@ -33,7 +36,7 @@ async function loadTestModel() {
 describe("AssessmentFlow component (REQ-020, REQ-022)", () => {
   afterEach(() => {
     cleanup();
-    window.sessionStorage.clear();
+    clearStoredAssessment();
     mockPush.mockReset();
   });
 

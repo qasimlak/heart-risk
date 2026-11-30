@@ -21,17 +21,17 @@ export default function PrivacyPage() {
         <li>
           Age, sex, blood pressure, cholesterol, height, weight, BMI, eGFR,
           medication answers, diabetes history, and smoking status stay strictly
-          in browser memory and your active browser tab&apos;s temporary{" "}
-          <code>sessionStorage</code> so you can view or print the Result page.
+          in transient browser memory for your current session and are never
+          written to browser disk storage or sent over the network.
         </li>
         <li>
-          A button on the Result page clears temporary assessment data from{" "}
-          <code>sessionStorage</code> immediately. Closing your tab also clears{" "}
-          <code>sessionStorage</code>.
+          A button on the Result page clears the active assessment from memory
+          immediately; reloading or closing your tab also clears it.
         </li>
         <li>
-          If you choose a light or dark theme toggle, your theme preference is
-          saved locally in browser <code>localStorage</code>.
+          If you choose a light or dark theme toggle, your non-sensitive display
+          theme preference is saved locally in browser <code>localStorage</code>
+          .
         </li>
       </ul>
 
