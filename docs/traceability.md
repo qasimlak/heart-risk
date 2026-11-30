@@ -17,10 +17,10 @@ Update this table in the same pull request that adds or changes a test.
 | REQ-002 | Model file is JSON with SHA-256 checksum verified at build time | `tests/unit/model-schema.test.ts`, `tests/unit/model-integrity.test.ts`, `ml/tests/test_export_and_evaluate.py` | Unit / Cross-language | [x] Active (Phase 1) |
 | REQ-003 | No `.pkl` files anywhere in the build output | `.github/workflows/ci.yml` (`no-pickle`) | Static | [x] Active (Phase 0) |
 | REQ-004 | PREVENT equation output matches `preventr` within stated tolerance | `tests/parity/prevent-parity.test.ts` | Parity | [ ] Phase 1 |
-| REQ-005 | Engine output is always between 0 and 1 | `tests/property/engine-invariants.test.ts` | Property | [ ] Phase 1 |
-| REQ-006 | Unit conversions round-trip without loss | `tests/property/unit-conversions.test.ts` | Property | [ ] Phase 1 |
-| REQ-007 | Same input always gives the same output | `tests/property/engine-invariants.test.ts` | Property | [ ] Phase 1 |
-| REQ-008 | Eligibility gate shows "not applicable" outside valid age range | `tests/e2e/eligibility.spec.ts` | E2E | [ ] Phase 2 |
+| REQ-005 | Engine output is always between 0 and 1 | `tests/property/engine-invariants.test.ts`, `tests/unit/risk-engine.test.ts` | Unit / Property | [x] Active (Phase 1) |
+| REQ-006 | Unit conversions round-trip without loss | `tests/property/unit-conversions.test.ts`, `tests/unit/risk-engine.test.ts` | Unit / Property | [x] Active (Phase 1) |
+| REQ-007 | Same input always gives the same output | `tests/property/engine-invariants.test.ts` | Property | [x] Active (Phase 1) |
+| REQ-008 | Eligibility gate shows "not applicable" outside valid age range | `tests/unit/risk-engine.test.ts`, `tests/e2e/eligibility.spec.ts` | Unit / E2E | [>] Engine gate active; E2E Phase 2 |
 | REQ-009 | Result wording uses "estimate" not "diagnosis" | `tests/e2e/result-wording.spec.ts` | E2E | [ ] Phase 2 |
 | REQ-010 | Emergency notice appears on every page | `tests/e2e/emergency-notice.spec.ts` | E2E | [ ] Phase 2 |
 | REQ-011 | No serious or critical accessibility issues on any page | `tests/a11y/` | Accessibility | [ ] Phase 3 |
