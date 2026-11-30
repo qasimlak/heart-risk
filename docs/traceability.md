@@ -14,7 +14,7 @@ Update this table in the same pull request that adds or changes a test.
 | Requirement ID | Description | Test file(s) | Layer | Status |
 |---|---|---|---|---|
 | REQ-001 | No health input may be sent over the network | `tests/security/no-network-requests.spec.ts` | Security / E2E | [ ] Phase 2 |
-| REQ-002 | Model file is JSON with SHA-256 checksum verified at build time | `tests/unit/model-schema.test.ts` | Unit | [>] Schema & helper |
+| REQ-002 | Model file is JSON with SHA-256 checksum verified at build time | `tests/unit/model-schema.test.ts`, `tests/unit/model-integrity.test.ts`, `ml/tests/test_export_and_evaluate.py` | Unit / Cross-language | [x] Active (Phase 1) |
 | REQ-003 | No `.pkl` files anywhere in the build output | `.github/workflows/ci.yml` (`no-pickle`) | Static | [x] Active (Phase 0) |
 | REQ-004 | PREVENT equation output matches `preventr` within stated tolerance | `tests/parity/prevent-parity.test.ts` | Parity | [ ] Phase 1 |
 | REQ-005 | Engine output is always between 0 and 1 | `tests/property/engine-invariants.test.ts` | Property | [ ] Phase 1 |
@@ -30,8 +30,8 @@ Update this table in the same pull request that adds or changes a test.
 | REQ-015 | Print summary includes date, inputs, model version and disclaimers | `tests/e2e/print-summary.spec.ts` | E2E | [ ] Phase 2 |
 | REQ-016 | App works offline after first visit | `tests/e2e/offline.spec.ts` | E2E | [ ] Phase 2 |
 | REQ-017 | No third-party scripts, fonts or trackers loaded | `tests/security/no-network-requests.spec.ts` | Security / E2E | [ ] Phase 2 |
-| REQ-018 | Data pipeline deduplicates before train/test split | `ml/tests/test_deduplication.py` | Data validation | [ ] Phase 1 |
-| REQ-019 | No data leakage across train/test split | `ml/tests/test_split.py` | Data validation | [ ] Phase 1 |
+| REQ-018 | Data pipeline deduplicates before train/test split | `ml/tests/test_deduplication.py` | Data validation | [x] Active (Phase 1) |
+| REQ-019 | No data leakage across train/test split | `ml/tests/test_split.py` | Data validation | [x] Active (Phase 1) |
 | REQ-020 | Three-step guided assessment with inline help, `inputmode`, unit toggles | `tests/e2e/assessment.spec.ts` | Component / E2E | [ ] Phase 2 |
 | REQ-021 | Result page shows estimate sentence, 100-person icon array, ranked factors | `tests/e2e/result-layout.spec.ts` | Component / E2E | [ ] Phase 2 |
 | REQ-022 | Schema validation (`zod`) on inputs/model JSON; no `dangerouslySetInnerHTML` | `tests/unit/model-schema.test.ts` | Unit / Static | [>] Schema unit tests |
