@@ -43,7 +43,7 @@ and their current status. It is updated by pull request referencing an issue.
 | # | Task | Status |
 |---|---|---|
 | 1.1 | Risk engine package scaffold (`packages/risk-engine`) | [ ] |
-| 1.2 | Shared input & model package schemas (`packages/model-schema`, `zod`) | [ ] |
+| 1.2 | Shared input & model package schemas (`packages/model-schema`, `zod`) | [x] |
 | 1.3 | PREVENT equation implementation (coefficients from primary paper) | [ ] |
 | 1.4 | Reference results generated from R `preventr` and JSON checksum export | [ ] |
 | 1.5 | Unit tests - conversions, validators, equation terms, model integrity | [ ] |
