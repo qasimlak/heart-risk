@@ -2,6 +2,20 @@
   "name": "@heart-risk/model-schema",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "license": "MIT",
-  "description": "Shared schemas for user inputs and model JSON packages"
+  "description": "Shared schemas for user inputs and model JSON packages",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  }
 }

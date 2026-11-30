@@ -14,7 +14,7 @@ Update this table in the same pull request that adds or changes a test.
 | Requirement ID | Description | Test file(s) | Layer | Status |
 |---|---|---|---|---|
 | REQ-001 | No health input may be sent over the network | `tests/security/no-network-requests.spec.ts` | Security / E2E | [ ] Phase 2 |
-| REQ-002 | Model file is JSON with SHA-256 checksum verified at build time | `tests/unit/model-integrity.test.ts` | Unit | [ ] Phase 1 |
+| REQ-002 | Model file is JSON with SHA-256 checksum verified at build time | `tests/unit/model-schema.test.ts` | Unit | [>] Schema & helper |
 | REQ-003 | No `.pkl` files anywhere in the build output | `.github/workflows/ci.yml` (`no-pickle`) | Static | [x] Active (Phase 0) |
 | REQ-004 | PREVENT equation output matches `preventr` within stated tolerance | `tests/parity/prevent-parity.test.ts` | Parity | [ ] Phase 1 |
 | REQ-005 | Engine output is always between 0 and 1 | `tests/property/engine-invariants.test.ts` | Property | [ ] Phase 1 |
@@ -34,7 +34,7 @@ Update this table in the same pull request that adds or changes a test.
 | REQ-019 | No data leakage across train/test split | `ml/tests/test_split.py` | Data validation | [ ] Phase 1 |
 | REQ-020 | Three-step guided assessment with inline help, `inputmode`, unit toggles | `tests/e2e/assessment.spec.ts` | Component / E2E | [ ] Phase 2 |
 | REQ-021 | Result page shows estimate sentence, 100-person icon array, ranked factors | `tests/e2e/result-layout.spec.ts` | Component / E2E | [ ] Phase 2 |
-| REQ-022 | Schema validation (`zod`) on inputs/model JSON; no `dangerouslySetInnerHTML` | `tests/unit/schema.test.ts` | Unit / Static | [ ] Phase 1 |
+| REQ-022 | Schema validation (`zod`) on inputs/model JSON; no `dangerouslySetInnerHTML` | `tests/unit/model-schema.test.ts` | Unit / Static | [>] Schema unit tests |
 | REQ-023 | Light and dark themes using `4`/`8 px` spacing and calm tokens | `tests/unit/design-tokens.test.ts`, `tests/visual/themes.spec.ts` | Unit / Visual / A11y | [>] Phase 0 tokens |
 | REQ-024 | Mobile-first `360 px` layout without horizontal scroll; self-hosted font | `tests/visual/responsive.spec.ts` | Visual / E2E | [ ] Phase 2 |
 | REQ-025 | Security headers (HSTS, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`) | `tests/security/headers.spec.ts` | Security | [ ] Phase 3 |

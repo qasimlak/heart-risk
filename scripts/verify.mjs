@@ -85,6 +85,12 @@ function main() {
       "node_modules/typescript/bin/tsc",
       "--noEmit",
     ]),
+    runStep("Typecheck (tsc model-schema)", "node", [
+      "node_modules/typescript/bin/tsc",
+      "--noEmit",
+      "-p",
+      "packages/model-schema/tsconfig.json",
+    ]),
     runStep("Typecheck (tsc web)", "node", [
       "node_modules/typescript/bin/tsc",
       "--noEmit",
