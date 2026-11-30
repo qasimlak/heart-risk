@@ -21,8 +21,8 @@ Update this table in the same pull request that adds or changes a test.
 | REQ-006 | Unit conversions round-trip without loss | `tests/property/unit-conversions.test.ts`, `tests/unit/risk-engine.test.ts` | Unit / Property | [x] Active (Phase 1) |
 | REQ-007 | Same input always gives the same output | `tests/property/engine-invariants.test.ts` | Property | [x] Active (Phase 1) |
 | REQ-008 | Eligibility gate shows "not applicable" outside valid age range | `tests/unit/risk-engine.test.ts`, `tests/e2e/eligibility.spec.ts` | Unit / E2E | [>] Engine gate active; E2E Phase 2 |
-| REQ-009 | Result wording uses "estimate" not "diagnosis" | `tests/e2e/result-wording.spec.ts` | E2E | [ ] Phase 2 |
-| REQ-010 | Emergency notice appears on every page | `tests/e2e/emergency-notice.spec.ts` | E2E | [ ] Phase 2 |
+| REQ-009 | Result wording uses "estimate" not "diagnosis" | `tests/unit/web-model-parity.test.ts`, `tests/e2e/result-wording.spec.ts` | Static / E2E | [>] Static copy guard; E2E Phase 2 |
+| REQ-010 | Emergency notice appears on every page | `tests/unit/web-model-parity.test.ts`, `tests/e2e/emergency-notice.spec.ts` | Unit / E2E | [>] RootLayout check; E2E Phase 2 |
 | REQ-011 | No serious or critical accessibility issues on any page | `tests/a11y/` | Accessibility | [ ] Phase 3 |
 | REQ-012 | LCP <= 2.5 s, CLS <= 0.1, INP <= 200 ms on mid-range phone | `tests/perf/` | Performance | [ ] Phase 3 |
 | REQ-013 | Strict CSP with no inline scripts | `tests/security/headers.spec.ts` | Security | [ ] Phase 3 |
@@ -34,8 +34,8 @@ Update this table in the same pull request that adds or changes a test.
 | REQ-019 | No data leakage across train/test split | `ml/tests/test_split.py` | Data validation | [x] Active (Phase 1) |
 | REQ-020 | Three-step guided assessment with inline help, `inputmode`, unit toggles | `tests/e2e/assessment.spec.ts` | Component / E2E | [ ] Phase 2 |
 | REQ-021 | Result page shows estimate sentence, 100-person icon array, ranked factors | `tests/e2e/result-layout.spec.ts` | Component / E2E | [ ] Phase 2 |
-| REQ-022 | Schema validation (`zod`) on inputs/model JSON; no `dangerouslySetInnerHTML` | `tests/unit/model-schema.test.ts` | Unit / Static | [>] Schema unit tests |
-| REQ-023 | Light and dark themes using `4`/`8 px` spacing and calm tokens | `tests/unit/design-tokens.test.ts`, `tests/visual/themes.spec.ts` | Unit / Visual / A11y | [>] Phase 0 tokens |
+| REQ-022 | Schema validation (`zod`) on inputs/model JSON; no `dangerouslySetInnerHTML` | `tests/unit/model-schema.test.ts`, `tests/unit/web-model-parity.test.ts` | Unit / Static | [>] Schema & static safety active |
+| REQ-023 | Light and dark themes using `4`/`8 px` spacing and calm tokens | `tests/unit/design-tokens.test.ts`, `tests/visual/themes.spec.ts` | Unit / Visual / A11y | [>] Themes & toggle in web app |
 | REQ-024 | Mobile-first `360 px` layout without horizontal scroll; self-hosted font | `tests/visual/responsive.spec.ts` | Visual / E2E | [ ] Phase 2 |
 | REQ-025 | Security headers (HSTS, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`) | `tests/security/headers.spec.ts` | Security | [ ] Phase 3 |
 | REQ-026 | Required pages present: Home, Assessment, Result, Method, Privacy, A11y, Terms, 404 | `tests/e2e/navigation.spec.ts` | E2E | [ ] Phase 2 |
