@@ -6,7 +6,7 @@ import {
   type Sex,
   type TimeHorizon,
 } from "@heart-risk/model-schema";
-import { cholesterolToMgDl, cholesterolToMmolL, computeBmi } from "./units.js";
+import { cholesterolToMgDl, cholesterolToMmolL, computeBmi } from "./units";
 
 export type EligibilityIssueCode =
   | "EXISTING_CVD"

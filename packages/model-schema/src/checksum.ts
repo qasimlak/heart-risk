@@ -1,4 +1,4 @@
-import { ModelPackageSchema, type ModelPackage } from "./model-package.js";
+import { ModelPackageSchema, type ModelPackage } from "./model-package";
 
 const SHA256_HEX_PATTERN = /^[a-f0-9]{64}$/;
 

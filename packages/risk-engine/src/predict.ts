@@ -10,8 +10,8 @@ import {
   checkPreventEligibility,
   type EligibilityIssue,
   type NormalizedPreventClinicalInput,
-} from "./eligibility.js";
-import { roundHalfUp } from "./units.js";
+} from "./eligibility";
+import { roundHalfUp } from "./units";
 
 export interface PreventTransformedTerms {
   age: number;
