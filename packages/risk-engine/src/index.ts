@@ -14,7 +14,7 @@ export {
   mmolLToMgDl,
   roundHalfUp,
   weightToKg,
-} from "./units.js";
+} from "./units";
 
 export {
   checkPreventEligibility,
@@ -23,13 +23,13 @@ export {
   type EligibilityIssueCode,
   type EligibilityResult,
   type NormalizedPreventClinicalInput,
-} from "./eligibility.js";
+} from "./eligibility";
 
 export {
   ModelIntegrityError,
   assertModelPackageStructure,
   loadVerifiedModelPackage,
-} from "./loader.js";
+} from "./loader";
 
 export {
   computePreventTerms,
@@ -45,4 +45,4 @@ export {
   type RiskDirection,
   type RiskFactorCategory,
   type RiskFactorId,
-} from "./predict.js";
+} from "./predict";

@@ -22,7 +22,7 @@ export {
   type TimeHorizon,
   type WeightInput,
   type WeightUnit,
-} from "./inputs.js";
+} from "./inputs";
 
 export {
   ModelChecksumSchema,
@@ -33,7 +33,7 @@ export {
   type ModelPackage,
   type PreventBaseCoefficients,
   type PreventCentering,
-} from "./model-package.js";
+} from "./model-package";
 
 export {
   ModelIntegrityError,
@@ -42,4 +42,4 @@ export {
   parseAndVerifyModelPackage,
   sha256Hex,
   verifySha256Hex,
-} from "./checksum.js";
+} from "./checksum";

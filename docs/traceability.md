@@ -32,7 +32,7 @@ Update this table in the same pull request that adds or changes a test.
 | REQ-017 | No third-party scripts, fonts or trackers loaded | `tests/security/no-network-requests.spec.ts` | Security / E2E | [ ] Phase 2 |
 | REQ-018 | Data pipeline deduplicates before train/test split | `ml/tests/test_deduplication.py` | Data validation | [x] Active (Phase 1) |
 | REQ-019 | No data leakage across train/test split | `ml/tests/test_split.py` | Data validation | [x] Active (Phase 1) |
-| REQ-020 | Three-step guided assessment with inline help, `inputmode`, unit toggles | `tests/e2e/assessment.spec.ts` | Component / E2E | [ ] Phase 2 |
+| REQ-020 | Three-step guided assessment with inline help, `inputmode`, unit toggles | `tests/component/assessment-flow.test.tsx`, `tests/e2e/assessment.spec.ts` | Component / E2E | [>] Component tests active; E2E Phase 2 |
 | REQ-021 | Result page shows estimate sentence, 100-person icon array, ranked factors | `tests/e2e/result-layout.spec.ts` | Component / E2E | [ ] Phase 2 |
 | REQ-022 | Schema validation (`zod`) on inputs/model JSON; no `dangerouslySetInnerHTML` | `tests/unit/model-schema.test.ts`, `tests/unit/web-model-parity.test.ts` | Unit / Static | [>] Schema & static safety active |
 | REQ-023 | Light and dark themes using `4`/`8 px` spacing and calm tokens | `tests/unit/design-tokens.test.ts`, `tests/visual/themes.spec.ts` | Unit / Visual / A11y | [>] Themes & toggle in web app |

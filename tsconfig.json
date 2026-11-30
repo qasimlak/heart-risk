@@ -1,13 +1,18 @@
 {
   "extends": "./tsconfig.base.json",
   "compilerOptions": {
-    "lib": ["ES2023", "DOM"],
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
     "noEmit": true,
-    "types": ["node"]
+    "types": ["node"],
+    "paths": {
+      "@/*": ["./apps/web/src/*"]
+    }
   },
   "include": [
     "vitest.config.mts",
     "tests/**/*.ts",
+    "tests/**/*.tsx",
     "packages/model-schema/src/**/*.ts",
     "packages/risk-engine/src/**/*.ts"
   ]
