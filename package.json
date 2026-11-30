@@ -18,11 +18,16 @@
     "lint": "eslint . && npm run lint --workspace=@heart-risk/web",
     "typecheck": "tsc --noEmit && npm run typecheck --workspace=@heart-risk/web",
     "test:unit": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:parity": "vitest run tests/parity/prevent-parity.test.ts",
+    "test:mutation": "stryker run",
     "build": "npm run build --workspace=@heart-risk/web",
     "verify": "node scripts/verify.mjs"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
+    "@stryker-mutator/core": "10.1.1",
+    "@stryker-mutator/vitest-runner": "10.1.1",
     "@types/node": "26.6.11",
     "@vitest/coverage-v8": "5.1.2",
     "eslint": "10.16.0",

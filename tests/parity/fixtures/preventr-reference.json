@@ -1,0 +1,6728 @@
+{
+  "generatedAt": "2026-11-30",
+  "preventrVersion": "0.12.2",
+  "model": "base",
+  "caseCount": 240,
+  "cases": [
+    {
+      "id": "boundary-001",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 30,
+        "sex": "female",
+        "systolicBpMmHg": 90,
+        "totalCholesterol": 130,
+        "hdlCholesterol": 20,
+        "bmi": 18.5,
+        "egfrMlMin": 15,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.113,
+        "ascvd": 0.051,
+        "hf": 0.051
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1134616873132069,
+        "ascvd": 0.05092689388961328,
+        "hf": 0.05074891373476666
+      }
+    },
+    {
+      "id": "boundary-002",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 30,
+        "sex": "male",
+        "systolicBpMmHg": 90,
+        "totalCholesterol": 130,
+        "hdlCholesterol": 20,
+        "bmi": 18.5,
+        "egfrMlMin": 15,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.156,
+        "ascvd": 0.053,
+        "hf": 0.08400000000000001
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.155618899478739,
+        "ascvd": 0.05276506555663674,
+        "hf": 0.08405256043603622
+      }
+    },
+    {
+      "id": "boundary-003",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 79,
+        "sex": "female",
+        "systolicBpMmHg": 180,
+        "totalCholesterol": 320,
+        "hdlCholesterol": 100,
+        "bmi": 39.899999999999999,
+        "egfrMlMin": 140,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.245,
+        "ascvd": 0.182,
+        "hf": 0.299
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2454056860767911,
+        "ascvd": 0.1823026764441421,
+        "hf": 0.2994534587416336
+      }
+    },
+    {
+      "id": "boundary-004",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 79,
+        "sex": "male",
+        "systolicBpMmHg": 180,
+        "totalCholesterol": 320,
+        "hdlCholesterol": 100,
+        "bmi": 39.899999999999999,
+        "egfrMlMin": 140,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.369,
+        "ascvd": 0.274,
+        "hf": 0.381
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3692477375065191,
+        "ascvd": 0.2744997281264193,
+        "hf": 0.3807181609661894
+      }
+    },
+    {
+      "id": "boundary-005",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 59,
+        "sex": "female",
+        "systolicBpMmHg": 110,
+        "totalCholesterol": 200,
+        "hdlCholesterol": 50,
+        "bmi": 30,
+        "egfrMlMin": 60,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.335,
+        "ascvd": 0.18,
+        "hf": 0.203
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3353581829543195,
+        "ascvd": 0.1798233831269286,
+        "hf": 0.2033499959797224
+      }
+    },
+    {
+      "id": "boundary-006",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 59,
+        "sex": "male",
+        "systolicBpMmHg": 110,
+        "totalCholesterol": 200,
+        "hdlCholesterol": 50,
+        "bmi": 30,
+        "egfrMlMin": 60,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.349,
+        "ascvd": 0.231,
+        "hf": 0.225
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3486530554472493,
+        "ascvd": 0.2312946494353036,
+        "hf": 0.2252531608163065
+      }
+    },
+    {
+      "id": "boundary-007",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 60,
+        "sex": "female",
+        "systolicBpMmHg": 109,
+        "totalCholesterol": 190,
+        "hdlCholesterol": 45,
+        "bmi": 29.899999999999999,
+        "egfrMlMin": 59,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.059,
+        "ascvd": 0.034,
+        "hf": 0.028
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.05936479854127442,
+        "ascvd": 0.03404665914969836,
+        "hf": 0.02795811945900065
+      }
+    },
+    {
+      "id": "boundary-008",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 60,
+        "sex": "male",
+        "systolicBpMmHg": 111,
+        "totalCholesterol": 210,
+        "hdlCholesterol": 55,
+        "bmi": 30.100000000000001,
+        "egfrMlMin": 61,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.137,
+        "ascvd": 0.08500000000000001,
+        "hf": 0.07099999999999999
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1365070228920055,
+        "ascvd": 0.08548324500430754,
+        "hf": 0.07108425279569676
+      }
+    },
+    {
+      "id": "boundary-009",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 45,
+        "sex": "female",
+        "systolicBpMmHg": 130,
+        "totalCholesterol": 3.36,
+        "hdlCholesterol": 0.52,
+        "bmi": 25,
+        "egfrMlMin": 90,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.025,
+        "ascvd": 0.015,
+        "hf": 0.005
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.02464169175325438,
+        "ascvd": 0.01510879325453818,
+        "hf": 0.005430749907618297
+      }
+    },
+    {
+      "id": "boundary-010",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 45,
+        "sex": "male",
+        "systolicBpMmHg": 130,
+        "totalCholesterol": 8.279999999999999,
+        "hdlCholesterol": 2.59,
+        "bmi": 25,
+        "egfrMlMin": 90,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.434,
+        "ascvd": 0.273,
+        "hf": 0.291
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.4337926750319773,
+        "ascvd": 0.2730770477422947,
+        "hf": 0.2909407197270637
+      }
+    },
+    {
+      "id": "boundary-011",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 55,
+        "sex": "female",
+        "systolicBpMmHg": 110,
+        "totalCholesterol": 4.8,
+        "hdlCholesterol": 1.3,
+        "bmi": 25,
+        "egfrMlMin": 90,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.025,
+        "ascvd": 0.015,
+        "hf": 0.008999999999999999
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.0248967497563436,
+        "ascvd": 0.01507897308184633,
+        "hf": 0.009303113427827013
+      }
+    },
+    {
+      "id": "boundary-012",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 55,
+        "sex": "male",
+        "systolicBpMmHg": 110,
+        "totalCholesterol": 4.8,
+        "hdlCholesterol": 1.3,
+        "bmi": 25,
+        "egfrMlMin": 90,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.192,
+        "ascvd": 0.118,
+        "hf": 0.094
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1917565831544827,
+        "ascvd": 0.1179749961149149,
+        "hf": 0.09442621700949437
+      }
+    },
+    {
+      "id": "random-001",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 65,
+        "sex": "female",
+        "systolicBpMmHg": 175,
+        "totalCholesterol": 194,
+        "hdlCholesterol": 99,
+        "bmi": 20.199999999999999,
+        "egfrMlMin": 64,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.08,
+        "ascvd": 0.046,
+        "hf": 0.07000000000000001
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.0801235820682763,
+        "ascvd": 0.04619920695447041,
+        "hf": 0.07025591582099493
+      }
+    },
+    {
+      "id": "random-002",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 46,
+        "sex": "female",
+        "systolicBpMmHg": 125,
+        "totalCholesterol": 161,
+        "hdlCholesterol": 25,
+        "bmi": 20,
+        "egfrMlMin": 72,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.182,
+        "ascvd": 0.108,
+        "hf": 0.051
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1817541216055461,
+        "ascvd": 0.1081339755127084,
+        "hf": 0.05079599839928251
+      }
+    },
+    {
+      "id": "random-003",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 48,
+        "sex": "male",
+        "systolicBpMmHg": 157,
+        "totalCholesterol": 5,
+        "hdlCholesterol": 1.7,
+        "bmi": 34.399999999999999,
+        "egfrMlMin": 118,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.173,
+        "ascvd": 0.096,
+        "hf": 0.146
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1734775658569178,
+        "ascvd": 0.09635728587723115,
+        "hf": 0.1460676790464573
+      }
+    },
+    {
+      "id": "random-004",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 42,
+        "sex": "male",
+        "systolicBpMmHg": 111,
+        "totalCholesterol": 179,
+        "hdlCholesterol": 37,
+        "bmi": 32.799999999999997,
+        "egfrMlMin": 23,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.276,
+        "ascvd": 0.133,
+        "hf": 0.205
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2756635463338684,
+        "ascvd": 0.1325687410844625,
+        "hf": 0.2052544218917645
+      }
+    },
+    {
+      "id": "random-005",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 56,
+        "sex": "female",
+        "systolicBpMmHg": 174,
+        "totalCholesterol": 267,
+        "hdlCholesterol": 28,
+        "bmi": 20.5,
+        "egfrMlMin": 64,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.136,
+        "ascvd": 0.103,
+        "hf": 0.034
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1363393569856442,
+        "ascvd": 0.1033970231039326,
+        "hf": 0.03385085597588001
+      }
+    },
+    {
+      "id": "random-006",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 45,
+        "sex": "female",
+        "systolicBpMmHg": 116,
+        "totalCholesterol": 7.47,
+        "hdlCholesterol": 2.03,
+        "bmi": 20.699999999999999,
+        "egfrMlMin": 61,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.093,
+        "ascvd": 0.064,
+        "hf": 0.042
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.09307621447835619,
+        "ascvd": 0.06402979750535073,
+        "hf": 0.04150872272862723
+      }
+    },
+    {
+      "id": "random-007",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 43,
+        "sex": "male",
+        "systolicBpMmHg": 102,
+        "totalCholesterol": 249,
+        "hdlCholesterol": 66,
+        "bmi": 38.600000000000001,
+        "egfrMlMin": 40,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.1,
+        "ascvd": 0.051,
+        "hf": 0.105
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.0998738005859527,
+        "ascvd": 0.05069122929586865,
+        "hf": 0.1052573863629025
+      }
+    },
+    {
+      "id": "random-008",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 35,
+        "sex": "male",
+        "systolicBpMmHg": 109,
+        "totalCholesterol": 313,
+        "hdlCholesterol": 24,
+        "bmi": 30.199999999999999,
+        "egfrMlMin": 29,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.254,
+        "ascvd": 0.156,
+        "hf": 0.06
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2538262137190652,
+        "ascvd": 0.155895013081065,
+        "hf": 0.06049356389029251
+      }
+    },
+    {
+      "id": "random-009",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 79,
+        "sex": "female",
+        "systolicBpMmHg": 126,
+        "totalCholesterol": 3.4,
+        "hdlCholesterol": 1.48,
+        "bmi": 31.600000000000001,
+        "egfrMlMin": 118,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.275,
+        "ascvd": 0.123,
+        "hf": 0.139
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2746734066420747,
+        "ascvd": 0.1225351371788974,
+        "hf": 0.1391797870503488
+      }
+    },
+    {
+      "id": "random-010",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 50,
+        "sex": "female",
+        "systolicBpMmHg": 120,
+        "totalCholesterol": 219,
+        "hdlCholesterol": 43,
+        "bmi": 36.200000000000003,
+        "egfrMlMin": 128,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.153,
+        "ascvd": 0.101,
+        "hf": 0.075
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1526249653392612,
+        "ascvd": 0.1010825442118497,
+        "hf": 0.07458538822313802
+      }
+    },
+    {
+      "id": "random-011",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 66,
+        "sex": "male",
+        "systolicBpMmHg": 116,
+        "totalCholesterol": 130,
+        "hdlCholesterol": 100,
+        "bmi": 19.899999999999999,
+        "egfrMlMin": 30,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.126,
+        "ascvd": 0.043,
+        "hf": 0.117
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.126174916374181,
+        "ascvd": 0.04282639607567145,
+        "hf": 0.1166286459358548
+      }
+    },
+    {
+      "id": "random-012",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 33,
+        "sex": "male",
+        "systolicBpMmHg": 158,
+        "totalCholesterol": 4.08,
+        "hdlCholesterol": 1.05,
+        "bmi": 28.100000000000001,
+        "egfrMlMin": 61,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.476,
+        "ascvd": 0.313,
+        "hf": 0.353
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.4762241843241498,
+        "ascvd": 0.3129510624786038,
+        "hf": 0.3532111727141896
+      }
+    },
+    {
+      "id": "random-013",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 54,
+        "sex": "female",
+        "systolicBpMmHg": 102,
+        "totalCholesterol": 283,
+        "hdlCholesterol": 62,
+        "bmi": 19.300000000000001,
+        "egfrMlMin": 35,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.227,
+        "ascvd": 0.126,
+        "hf": 0.159
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2268686379834349,
+        "ascvd": 0.1256555836429435,
+        "hf": 0.1589097507038226
+      }
+    },
+    {
+      "id": "random-014",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 55,
+        "sex": "female",
+        "systolicBpMmHg": 114,
+        "totalCholesterol": 185,
+        "hdlCholesterol": 22,
+        "bmi": 18.5,
+        "egfrMlMin": 42,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.46,
+        "ascvd": 0.269,
+        "hf": 0.215
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.4601915565044694,
+        "ascvd": 0.2687765566033153,
+        "hf": 0.2152395158877556
+      }
+    },
+    {
+      "id": "random-015",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 67,
+        "sex": "male",
+        "systolicBpMmHg": 105,
+        "totalCholesterol": 7.51,
+        "hdlCholesterol": 1.09,
+        "bmi": 28.5,
+        "egfrMlMin": 76,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.218,
+        "ascvd": 0.165,
+        "hf": 0.118
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2183973042250578,
+        "ascvd": 0.1653351151043971,
+        "hf": 0.1179587447848261
+      }
+    },
+    {
+      "id": "random-016",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 41,
+        "sex": "male",
+        "systolicBpMmHg": 178,
+        "totalCholesterol": 287,
+        "hdlCholesterol": 74,
+        "bmi": 19.800000000000001,
+        "egfrMlMin": 102,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.338,
+        "ascvd": 0.23,
+        "hf": 0.125
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3375521190010038,
+        "ascvd": 0.2302017348324694,
+        "hf": 0.1254321293455685
+      }
+    },
+    {
+      "id": "random-017",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 63,
+        "sex": "female",
+        "systolicBpMmHg": 168,
+        "totalCholesterol": 277,
+        "hdlCholesterol": 56,
+        "bmi": 34.799999999999997,
+        "egfrMlMin": 95,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.092,
+        "ascvd": 0.067,
+        "hf": 0.058
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.09181942213959152,
+        "ascvd": 0.06699005763031433,
+        "hf": 0.05754588953126172
+      }
+    },
+    {
+      "id": "random-018",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 50,
+        "sex": "female",
+        "systolicBpMmHg": 97,
+        "totalCholesterol": 3.56,
+        "hdlCholesterol": 2.46,
+        "bmi": 38.5,
+        "egfrMlMin": 26,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.226,
+        "ascvd": 0.089,
+        "hf": 0.571
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2257569102571922,
+        "ascvd": 0.08850794478622305,
+        "hf": 0.5710856508748962
+      }
+    },
+    {
+      "id": "random-019",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 69,
+        "sex": "male",
+        "systolicBpMmHg": 162,
+        "totalCholesterol": 248,
+        "hdlCholesterol": 52,
+        "bmi": 19.5,
+        "egfrMlMin": 73,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.252,
+        "ascvd": 0.188,
+        "hf": 0.14
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2524383406509025,
+        "ascvd": 0.1882748106982077,
+        "hf": 0.1397390714009171
+      }
+    },
+    {
+      "id": "random-020",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 36,
+        "sex": "male",
+        "systolicBpMmHg": 123,
+        "totalCholesterol": 248,
+        "hdlCholesterol": 35,
+        "bmi": 18.600000000000001,
+        "egfrMlMin": 41,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.449,
+        "ascvd": 0.281,
+        "hf": 0.163
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.4494853175428551,
+        "ascvd": 0.2806927593023054,
+        "hf": 0.1633163595584399
+      }
+    },
+    {
+      "id": "random-021",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 38,
+        "sex": "female",
+        "systolicBpMmHg": 157,
+        "totalCholesterol": 4.15,
+        "hdlCholesterol": 2.06,
+        "bmi": 39.700000000000003,
+        "egfrMlMin": 19,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.208,
+        "ascvd": 0.103,
+        "hf": 0.371
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2079998282264932,
+        "ascvd": 0.1025043853010227,
+        "hf": 0.3711752118348771
+      }
+    },
+    {
+      "id": "random-022",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 47,
+        "sex": "female",
+        "systolicBpMmHg": 135,
+        "totalCholesterol": 210,
+        "hdlCholesterol": 48,
+        "bmi": 27.5,
+        "egfrMlMin": 29,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.583,
+        "ascvd": 0.354,
+        "hf": 0.459
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.5833409701784217,
+        "ascvd": 0.3537936567150505,
+        "hf": 0.4590798952379133
+      }
+    },
+    {
+      "id": "random-023",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 58,
+        "sex": "male",
+        "systolicBpMmHg": 127,
+        "totalCholesterol": 211,
+        "hdlCholesterol": 53,
+        "bmi": 37.799999999999997,
+        "egfrMlMin": 51,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.099,
+        "ascvd": 0.056,
+        "hf": 0.079
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.09891214520746443,
+        "ascvd": 0.05642600795648386,
+        "hf": 0.07938419190596113
+      }
+    },
+    {
+      "id": "random-024",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 38,
+        "sex": "male",
+        "systolicBpMmHg": 118,
+        "totalCholesterol": 4.64,
+        "hdlCholesterol": 1.65,
+        "bmi": 38.799999999999997,
+        "egfrMlMin": 84,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.056,
+        "ascvd": 0.037,
+        "hf": 0.052
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.05638789767132169,
+        "ascvd": 0.03708404653574883,
+        "hf": 0.05220313284828703
+      }
+    },
+    {
+      "id": "random-025",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 74,
+        "sex": "female",
+        "systolicBpMmHg": 134,
+        "totalCholesterol": 212,
+        "hdlCholesterol": 28,
+        "bmi": 21,
+        "egfrMlMin": 23,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.286,
+        "ascvd": 0.149,
+        "hf": 0.183
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2862462543093436,
+        "ascvd": 0.1493375458031542,
+        "hf": 0.1834689851283103
+      }
+    },
+    {
+      "id": "random-026",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 46,
+        "sex": "female",
+        "systolicBpMmHg": 127,
+        "totalCholesterol": 265,
+        "hdlCholesterol": 71,
+        "bmi": 30.899999999999999,
+        "egfrMlMin": 112,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.223,
+        "ascvd": 0.143,
+        "hf": 0.154
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2233033259702819,
+        "ascvd": 0.1428325793839295,
+        "hf": 0.1540655242947329
+      }
+    },
+    {
+      "id": "random-027",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 42,
+        "sex": "male",
+        "systolicBpMmHg": 172,
+        "totalCholesterol": 4.92,
+        "hdlCholesterol": 0.57,
+        "bmi": 20.199999999999999,
+        "egfrMlMin": 132,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.077,
+        "ascvd": 0.053,
+        "hf": 0.021
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.07665325126121972,
+        "ascvd": 0.0534382112719991,
+        "hf": 0.02129104161396797
+      }
+    },
+    {
+      "id": "random-028",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 51,
+        "sex": "male",
+        "systolicBpMmHg": 124,
+        "totalCholesterol": 174,
+        "hdlCholesterol": 93,
+        "bmi": 19.300000000000001,
+        "egfrMlMin": 111,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.159,
+        "ascvd": 0.08400000000000001,
+        "hf": 0.157
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1593373410235869,
+        "ascvd": 0.08405241988228696,
+        "hf": 0.1574673773298251
+      }
+    },
+    {
+      "id": "random-029",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 77,
+        "sex": "female",
+        "systolicBpMmHg": 168,
+        "totalCholesterol": 133,
+        "hdlCholesterol": 69,
+        "bmi": 32.299999999999997,
+        "egfrMlMin": 138,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.25,
+        "ascvd": 0.111,
+        "hf": 0.127
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2504359074123068,
+        "ascvd": 0.1112878553368833,
+        "hf": 0.1265805910921706
+      }
+    },
+    {
+      "id": "random-030",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 57,
+        "sex": "female",
+        "systolicBpMmHg": 156,
+        "totalCholesterol": 5.06,
+        "hdlCholesterol": 1.79,
+        "bmi": 27.800000000000001,
+        "egfrMlMin": 32,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.338,
+        "ascvd": 0.179,
+        "hf": 0.262
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3375808806280484,
+        "ascvd": 0.1792571495916681,
+        "hf": 0.2618961389917286
+      }
+    },
+    {
+      "id": "random-031",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 38,
+        "sex": "male",
+        "systolicBpMmHg": 148,
+        "totalCholesterol": 303,
+        "hdlCholesterol": 64,
+        "bmi": 23,
+        "egfrMlMin": 34,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.127,
+        "ascvd": 0.065,
+        "hf": 0.052
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1270993139988632,
+        "ascvd": 0.06527983054602568,
+        "hf": 0.0524566992410672
+      }
+    },
+    {
+      "id": "random-032",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 37,
+        "sex": "male",
+        "systolicBpMmHg": 139,
+        "totalCholesterol": 156,
+        "hdlCholesterol": 46,
+        "bmi": 22.899999999999999,
+        "egfrMlMin": 59,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.181,
+        "ascvd": 0.112,
+        "hf": 0.089
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1812681115703894,
+        "ascvd": 0.1121199984066375,
+        "hf": 0.08936716570997637
+      }
+    },
+    {
+      "id": "random-033",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 71,
+        "sex": "female",
+        "systolicBpMmHg": 136,
+        "totalCholesterol": 7.19,
+        "hdlCholesterol": 2.41,
+        "bmi": 39.700000000000003,
+        "egfrMlMin": 54,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.174,
+        "ascvd": 0.113,
+        "hf": 0.237
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1739148034163644,
+        "ascvd": 0.1126856961365849,
+        "hf": 0.2371658262216967
+      }
+    },
+    {
+      "id": "random-034",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 36,
+        "sex": "female",
+        "systolicBpMmHg": 120,
+        "totalCholesterol": 269,
+        "hdlCholesterol": 23,
+        "bmi": 23.600000000000001,
+        "egfrMlMin": 106,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.15,
+        "ascvd": 0.107,
+        "hf": 0.017
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1498144448550494,
+        "ascvd": 0.1067535812694179,
+        "hf": 0.01652723967546014
+      }
+    },
+    {
+      "id": "random-035",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 53,
+        "sex": "male",
+        "systolicBpMmHg": 98,
+        "totalCholesterol": 296,
+        "hdlCholesterol": 43,
+        "bmi": 32.100000000000001,
+        "egfrMlMin": 110,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.048,
+        "ascvd": 0.038,
+        "hf": 0.017
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.0480799302663323,
+        "ascvd": 0.03752301170426164,
+        "hf": 0.01741956387937962
+      }
+    },
+    {
+      "id": "random-036",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 39,
+        "sex": "male",
+        "systolicBpMmHg": 121,
+        "totalCholesterol": 8.01,
+        "hdlCholesterol": 1.86,
+        "bmi": 37.100000000000001,
+        "egfrMlMin": 40,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.446,
+        "ascvd": 0.268,
+        "hf": 0.425
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.4456322283919777,
+        "ascvd": 0.2683732132355783,
+        "hf": 0.4252860723090769
+      }
+    },
+    {
+      "id": "random-037",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 38,
+        "sex": "female",
+        "systolicBpMmHg": 147,
+        "totalCholesterol": 282,
+        "hdlCholesterol": 58,
+        "bmi": 39.600000000000001,
+        "egfrMlMin": 69,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.079,
+        "ascvd": 0.057,
+        "hf": 0.043
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.07924711100935385,
+        "ascvd": 0.0573639522254815,
+        "hf": 0.04338820100807645
+      }
+    },
+    {
+      "id": "random-038",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 31,
+        "sex": "female",
+        "systolicBpMmHg": 132,
+        "totalCholesterol": 314,
+        "hdlCholesterol": 34,
+        "bmi": 19.300000000000001,
+        "egfrMlMin": 129,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.145,
+        "ascvd": 0.106,
+        "hf": 0.011
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1451075145971314,
+        "ascvd": 0.1062885246534223,
+        "hf": 0.01144004359500335
+      }
+    },
+    {
+      "id": "random-039",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 57,
+        "sex": "male",
+        "systolicBpMmHg": 172,
+        "totalCholesterol": 6.12,
+        "hdlCholesterol": 1.68,
+        "bmi": 24.699999999999999,
+        "egfrMlMin": 120,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.133,
+        "ascvd": 0.08699999999999999,
+        "hf": 0.067
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1327842070798954,
+        "ascvd": 0.08712332912161816,
+        "hf": 0.06717237798228258
+      }
+    },
+    {
+      "id": "random-040",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 52,
+        "sex": "male",
+        "systolicBpMmHg": 165,
+        "totalCholesterol": 289,
+        "hdlCholesterol": 52,
+        "bmi": 39.700000000000003,
+        "egfrMlMin": 67,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.67,
+        "ascvd": 0.537,
+        "hf": 0.537
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.670075912557648,
+        "ascvd": 0.5374170823596015,
+        "hf": 0.5368387378261305
+      }
+    },
+    {
+      "id": "random-041",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 63,
+        "sex": "female",
+        "systolicBpMmHg": 143,
+        "totalCholesterol": 206,
+        "hdlCholesterol": 43,
+        "bmi": 30.5,
+        "egfrMlMin": 44,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.274,
+        "ascvd": 0.163,
+        "hf": 0.168
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2738152329227269,
+        "ascvd": 0.1631375920672307,
+        "hf": 0.1682764990695779
+      }
+    },
+    {
+      "id": "random-042",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 55,
+        "sex": "female",
+        "systolicBpMmHg": 104,
+        "totalCholesterol": 6.72,
+        "hdlCholesterol": 2.44,
+        "bmi": 22.800000000000001,
+        "egfrMlMin": 123,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.122,
+        "ascvd": 0.064,
+        "hf": 0.104
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1217438134693107,
+        "ascvd": 0.06420693193354979,
+        "hf": 0.1041685514086376
+      }
+    },
+    {
+      "id": "random-043",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 43,
+        "sex": "male",
+        "systolicBpMmHg": 149,
+        "totalCholesterol": 181,
+        "hdlCholesterol": 43,
+        "bmi": 21.300000000000001,
+        "egfrMlMin": 121,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.03,
+        "ascvd": 0.02,
+        "hf": 0.01
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.03031749529222636,
+        "ascvd": 0.0202696132339676,
+        "hf": 0.0104882366436876
+      }
+    },
+    {
+      "id": "random-044",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 50,
+        "sex": "male",
+        "systolicBpMmHg": 167,
+        "totalCholesterol": 160,
+        "hdlCholesterol": 57,
+        "bmi": 19,
+        "egfrMlMin": 18,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.535,
+        "ascvd": 0.253,
+        "hf": 0.473
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.535161782202334,
+        "ascvd": 0.2528708242178397,
+        "hf": 0.4729533566585906
+      }
+    },
+    {
+      "id": "random-045",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 64,
+        "sex": "female",
+        "systolicBpMmHg": 117,
+        "totalCholesterol": 3.74,
+        "hdlCholesterol": 1.17,
+        "bmi": 29,
+        "egfrMlMin": 102,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.049,
+        "ascvd": 0.029,
+        "hf": 0.023
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.04889923942446302,
+        "ascvd": 0.02864481037371974,
+        "hf": 0.02347621401365988
+      }
+    },
+    {
+      "id": "random-046",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 42,
+        "sex": "female",
+        "systolicBpMmHg": 168,
+        "totalCholesterol": 146,
+        "hdlCholesterol": 80,
+        "bmi": 36.700000000000003,
+        "egfrMlMin": 116,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.101,
+        "ascvd": 0.058,
+        "hf": 0.113
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1007504627521277,
+        "ascvd": 0.05762172710143622,
+        "hf": 0.1132043501331952
+      }
+    },
+    {
+      "id": "random-047",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 35,
+        "sex": "male",
+        "systolicBpMmHg": 132,
+        "totalCholesterol": 281,
+        "hdlCholesterol": 94,
+        "bmi": 27.199999999999999,
+        "egfrMlMin": 52,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.014,
+        "ascvd": 0.008999999999999999,
+        "hf": 0.006
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.01434446748196653,
+        "ascvd": 0.008654877450353602,
+        "hf": 0.006128829448618948
+      }
+    },
+    {
+      "id": "random-048",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 57,
+        "sex": "male",
+        "systolicBpMmHg": 155,
+        "totalCholesterol": 3.96,
+        "hdlCholesterol": 2.36,
+        "bmi": 31.5,
+        "egfrMlMin": 123,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.273,
+        "ascvd": 0.126,
+        "hf": 0.26
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2727004750731651,
+        "ascvd": 0.1257186230952094,
+        "hf": 0.2603855907638266
+      }
+    },
+    {
+      "id": "random-049",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 54,
+        "sex": "female",
+        "systolicBpMmHg": 159,
+        "totalCholesterol": 215,
+        "hdlCholesterol": 44,
+        "bmi": 32,
+        "egfrMlMin": 98,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.074,
+        "ascvd": 0.047,
+        "hf": 0.027
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.07369561514427431,
+        "ascvd": 0.04694002076386482,
+        "hf": 0.02728314957423483
+      }
+    },
+    {
+      "id": "random-050",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 50,
+        "sex": "female",
+        "systolicBpMmHg": 112,
+        "totalCholesterol": 291,
+        "hdlCholesterol": 96,
+        "bmi": 21.899999999999999,
+        "egfrMlMin": 75,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.226,
+        "ascvd": 0.136,
+        "hf": 0.199
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2264749678915681,
+        "ascvd": 0.1362718955092632,
+        "hf": 0.1994593568244973
+      }
+    },
+    {
+      "id": "random-051",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 43,
+        "sex": "male",
+        "systolicBpMmHg": 171,
+        "totalCholesterol": 6.3,
+        "hdlCholesterol": 2.34,
+        "bmi": 19.5,
+        "egfrMlMin": 18,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.307,
+        "ascvd": 0.13,
+        "hf": 0.345
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3068322218290825,
+        "ascvd": 0.130124607965488,
+        "hf": 0.3445854465820556
+      }
+    },
+    {
+      "id": "random-052",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 37,
+        "sex": "male",
+        "systolicBpMmHg": 149,
+        "totalCholesterol": 270,
+        "hdlCholesterol": 31,
+        "bmi": 23.399999999999999,
+        "egfrMlMin": 41,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.596,
+        "ascvd": 0.417,
+        "hf": 0.307
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.5957237076976115,
+        "ascvd": 0.4165259047192554,
+        "hf": 0.307403559687115
+      }
+    },
+    {
+      "id": "random-053",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 32,
+        "sex": "female",
+        "systolicBpMmHg": 179,
+        "totalCholesterol": 151,
+        "hdlCholesterol": 86,
+        "bmi": 28.5,
+        "egfrMlMin": 85,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.007,
+        "ascvd": 0.005,
+        "hf": 0.008
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.006511640027078568,
+        "ascvd": 0.005326504733864021,
+        "hf": 0.007815254992954251
+      }
+    },
+    {
+      "id": "random-054",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 49,
+        "sex": "female",
+        "systolicBpMmHg": 110,
+        "totalCholesterol": 5.73,
+        "hdlCholesterol": 1.17,
+        "bmi": 38.799999999999997,
+        "egfrMlMin": 103,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.254,
+        "ascvd": 0.157,
+        "hf": 0.188
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2540039474744409,
+        "ascvd": 0.1570213209635533,
+        "hf": 0.1880388517566862
+      }
+    },
+    {
+      "id": "random-055",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 58,
+        "sex": "male",
+        "systolicBpMmHg": 94,
+        "totalCholesterol": 212,
+        "hdlCholesterol": 22,
+        "bmi": 26.800000000000001,
+        "egfrMlMin": 82,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.108,
+        "ascvd": 0.067,
+        "hf": 0.043
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1079802967423783,
+        "ascvd": 0.06745148644182346,
+        "hf": 0.04256364626501716
+      }
+    },
+    {
+      "id": "random-056",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 43,
+        "sex": "male",
+        "systolicBpMmHg": 111,
+        "totalCholesterol": 296,
+        "hdlCholesterol": 52,
+        "bmi": 26.600000000000001,
+        "egfrMlMin": 46,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.183,
+        "ascvd": 0.123,
+        "hf": 0.064
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1826878684347114,
+        "ascvd": 0.1231045824388183,
+        "hf": 0.06410574227052433
+      }
+    },
+    {
+      "id": "random-057",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 52,
+        "sex": "female",
+        "systolicBpMmHg": 122,
+        "totalCholesterol": 4.75,
+        "hdlCholesterol": 2.59,
+        "bmi": 28.5,
+        "egfrMlMin": 116,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.018,
+        "ascvd": 0.01,
+        "hf": 0.021
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.01820405001917157,
+        "ascvd": 0.010385845283265,
+        "hf": 0.02135267521638059
+      }
+    },
+    {
+      "id": "random-058",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 30,
+        "sex": "female",
+        "systolicBpMmHg": 103,
+        "totalCholesterol": 168,
+        "hdlCholesterol": 87,
+        "bmi": 20.699999999999999,
+        "egfrMlMin": 93,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.063,
+        "ascvd": 0.031,
+        "hf": 0.101
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.06338109669781258,
+        "ascvd": 0.03137321914587,
+        "hf": 0.101226055732297
+      }
+    },
+    {
+      "id": "random-059",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 33,
+        "sex": "male",
+        "systolicBpMmHg": 127,
+        "totalCholesterol": 156,
+        "hdlCholesterol": 26,
+        "bmi": 21.300000000000001,
+        "egfrMlMin": 97,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.031,
+        "ascvd": 0.022,
+        "hf": 0.012
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.03096487048306009,
+        "ascvd": 0.02239673798416611,
+        "hf": 0.01212300623519875
+      }
+    },
+    {
+      "id": "random-060",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 50,
+        "sex": "male",
+        "systolicBpMmHg": 105,
+        "totalCholesterol": 4.3,
+        "hdlCholesterol": 1.55,
+        "bmi": 38.799999999999997,
+        "egfrMlMin": 43,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.419,
+        "ascvd": 0.202,
+        "hf": 0.516
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.4190036786347088,
+        "ascvd": 0.2021518807988112,
+        "hf": 0.5160228738283871
+      }
+    },
+    {
+      "id": "random-061",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 61,
+        "sex": "female",
+        "systolicBpMmHg": 172,
+        "totalCholesterol": 227,
+        "hdlCholesterol": 86,
+        "bmi": 37.5,
+        "egfrMlMin": 74,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.082,
+        "ascvd": 0.049,
+        "hf": 0.076
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.08216427233948655,
+        "ascvd": 0.04873278847016411,
+        "hf": 0.07634736226334117
+      }
+    },
+    {
+      "id": "random-062",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 42,
+        "sex": "female",
+        "systolicBpMmHg": 120,
+        "totalCholesterol": 217,
+        "hdlCholesterol": 42,
+        "bmi": 26.300000000000001,
+        "egfrMlMin": 105,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.138,
+        "ascvd": 0.08500000000000001,
+        "hf": 0.044
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1375384880653315,
+        "ascvd": 0.08458935714518039,
+        "hf": 0.04403676706242594
+      }
+    },
+    {
+      "id": "random-063",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 30,
+        "sex": "male",
+        "systolicBpMmHg": 129,
+        "totalCholesterol": 6.8,
+        "hdlCholesterol": 1,
+        "bmi": 35.299999999999997,
+        "egfrMlMin": 127,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.058,
+        "ascvd": 0.039,
+        "hf": 0.018
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.05786560110033515,
+        "ascvd": 0.03923494445728846,
+        "hf": 0.01847024436650785
+      }
+    },
+    {
+      "id": "random-064",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 52,
+        "sex": "male",
+        "systolicBpMmHg": 91,
+        "totalCholesterol": 278,
+        "hdlCholesterol": 68,
+        "bmi": 18.899999999999999,
+        "egfrMlMin": 58,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.319,
+        "ascvd": 0.2,
+        "hf": 0.163
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3194968715892449,
+        "ascvd": 0.199673869099807,
+        "hf": 0.1632787331679659
+      }
+    },
+    {
+      "id": "random-065",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 51,
+        "sex": "female",
+        "systolicBpMmHg": 164,
+        "totalCholesterol": 146,
+        "hdlCholesterol": 30,
+        "bmi": 28.100000000000001,
+        "egfrMlMin": 31,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.214,
+        "ascvd": 0.119,
+        "hf": 0.107
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2139425200658573,
+        "ascvd": 0.1188969412484778,
+        "hf": 0.1073530129114176
+      }
+    },
+    {
+      "id": "random-066",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 37,
+        "sex": "female",
+        "systolicBpMmHg": 95,
+        "totalCholesterol": 3.9,
+        "hdlCholesterol": 2.39,
+        "bmi": 33.899999999999999,
+        "egfrMlMin": 23,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.07000000000000001,
+        "ascvd": 0.025,
+        "hf": 0.168
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.06968986079569862,
+        "ascvd": 0.02461026427844064,
+        "hf": 0.168373722314111
+      }
+    },
+    {
+      "id": "random-067",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 71,
+        "sex": "male",
+        "systolicBpMmHg": 106,
+        "totalCholesterol": 247,
+        "hdlCholesterol": 52,
+        "bmi": 24.399999999999999,
+        "egfrMlMin": 81,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.182,
+        "ascvd": 0.122,
+        "hf": 0.097
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.181997114467515,
+        "ascvd": 0.1223377756889966,
+        "hf": 0.09685486298394633
+      }
+    },
+    {
+      "id": "random-068",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 52,
+        "sex": "male",
+        "systolicBpMmHg": 170,
+        "totalCholesterol": 180,
+        "hdlCholesterol": 83,
+        "bmi": 28.399999999999999,
+        "egfrMlMin": 56,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.291,
+        "ascvd": 0.157,
+        "hf": 0.233
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2909583474377878,
+        "ascvd": 0.1574425702632624,
+        "hf": 0.2329360905554634
+      }
+    },
+    {
+      "id": "random-069",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 45,
+        "sex": "female",
+        "systolicBpMmHg": 138,
+        "totalCholesterol": 3.94,
+        "hdlCholesterol": 1.83,
+        "bmi": 23.300000000000001,
+        "egfrMlMin": 90,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.049,
+        "ascvd": 0.03,
+        "hf": 0.051
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.04850490274719693,
+        "ascvd": 0.03048259769186383,
+        "hf": 0.05066451991523314
+      }
+    },
+    {
+      "id": "random-070",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 42,
+        "sex": "female",
+        "systolicBpMmHg": 100,
+        "totalCholesterol": 218,
+        "hdlCholesterol": 50,
+        "bmi": 38,
+        "egfrMlMin": 44,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.199,
+        "ascvd": 0.11,
+        "hf": 0.156
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1987349261663509,
+        "ascvd": 0.1100280016523494,
+        "hf": 0.1559740719379745
+      }
+    },
+    {
+      "id": "random-071",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 48,
+        "sex": "male",
+        "systolicBpMmHg": 126,
+        "totalCholesterol": 149,
+        "hdlCholesterol": 34,
+        "bmi": 33.799999999999997,
+        "egfrMlMin": 105,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.07199999999999999,
+        "ascvd": 0.044,
+        "hf": 0.047
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.07172832322561427,
+        "ascvd": 0.04363762867712804,
+        "hf": 0.04676747101746939
+      }
+    },
+    {
+      "id": "random-072",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 50,
+        "sex": "male",
+        "systolicBpMmHg": 180,
+        "totalCholesterol": 3.51,
+        "hdlCholesterol": 0.6899999999999999,
+        "bmi": 39.700000000000003,
+        "egfrMlMin": 53,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.617,
+        "ascvd": 0.424,
+        "hf": 0.598
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.6167843511471796,
+        "ascvd": 0.4240682426321371,
+        "hf": 0.5984983144035442
+      }
+    },
+    {
+      "id": "random-073",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 59,
+        "sex": "female",
+        "systolicBpMmHg": 91,
+        "totalCholesterol": 202,
+        "hdlCholesterol": 59,
+        "bmi": 30.100000000000001,
+        "egfrMlMin": 71,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.059,
+        "ascvd": 0.032,
+        "hf": 0.038
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.05943528881404537,
+        "ascvd": 0.03241021221840255,
+        "hf": 0.03804316609133059
+      }
+    },
+    {
+      "id": "random-074",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 50,
+        "sex": "female",
+        "systolicBpMmHg": 119,
+        "totalCholesterol": 285,
+        "hdlCholesterol": 80,
+        "bmi": 37.899999999999999,
+        "egfrMlMin": 49,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.334,
+        "ascvd": 0.196,
+        "hf": 0.389
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3341742475759815,
+        "ascvd": 0.1964050002371099,
+        "hf": 0.3886560241764207
+      }
+    },
+    {
+      "id": "random-075",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 42,
+        "sex": "male",
+        "systolicBpMmHg": 161,
+        "totalCholesterol": 5.13,
+        "hdlCholesterol": 1.05,
+        "bmi": 39.100000000000001,
+        "egfrMlMin": 55,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.112,
+        "ascvd": 0.06900000000000001,
+        "hf": 0.082
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1123769506454637,
+        "ascvd": 0.06892527055921188,
+        "hf": 0.08230619919629521
+      }
+    },
+    {
+      "id": "random-076",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 35,
+        "sex": "male",
+        "systolicBpMmHg": 122,
+        "totalCholesterol": 293,
+        "hdlCholesterol": 46,
+        "bmi": 19.199999999999999,
+        "egfrMlMin": 92,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.11,
+        "ascvd": 0.08599999999999999,
+        "hf": 0.021
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1098135706344915,
+        "ascvd": 0.08640577779835719,
+        "hf": 0.02101749254390077
+      }
+    },
+    {
+      "id": "random-077",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 67,
+        "sex": "female",
+        "systolicBpMmHg": 164,
+        "totalCholesterol": 239,
+        "hdlCholesterol": 35,
+        "bmi": 35.100000000000001,
+        "egfrMlMin": 130,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.118,
+        "ascvd": 0.081,
+        "hf": 0.065
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1182619448562858,
+        "ascvd": 0.08112204122192733,
+        "hf": 0.06473664093843043
+      }
+    },
+    {
+      "id": "random-078",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 37,
+        "sex": "female",
+        "systolicBpMmHg": 106,
+        "totalCholesterol": 5.75,
+        "hdlCholesterol": 1.57,
+        "bmi": 38.200000000000003,
+        "egfrMlMin": 31,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.17,
+        "ascvd": 0.091,
+        "hf": 0.165
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1700479118664419,
+        "ascvd": 0.09105369897629859,
+        "hf": 0.1649752072876425
+      }
+    },
+    {
+      "id": "random-079",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 75,
+        "sex": "male",
+        "systolicBpMmHg": 176,
+        "totalCholesterol": 154,
+        "hdlCholesterol": 83,
+        "bmi": 27.100000000000001,
+        "egfrMlMin": 113,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.151,
+        "ascvd": 0.08,
+        "hf": 0.123
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1514312366676899,
+        "ascvd": 0.08032155198112276,
+        "hf": 0.1226051784661797
+      }
+    },
+    {
+      "id": "random-080",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 31,
+        "sex": "male",
+        "systolicBpMmHg": 137,
+        "totalCholesterol": 251,
+        "hdlCholesterol": 82,
+        "bmi": 28.800000000000001,
+        "egfrMlMin": 44,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.091,
+        "ascvd": 0.046,
+        "hf": 0.052
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.09114797412654936,
+        "ascvd": 0.04613109317549154,
+        "hf": 0.05184428170431422
+      }
+    },
+    {
+      "id": "random-081",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 65,
+        "sex": "female",
+        "systolicBpMmHg": 141,
+        "totalCholesterol": 5.4,
+        "hdlCholesterol": 0.8,
+        "bmi": 27.199999999999999,
+        "egfrMlMin": 139,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.186,
+        "ascvd": 0.116,
+        "hf": 0.078
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1862518325701246,
+        "ascvd": 0.1164135617239535,
+        "hf": 0.0778873471120369
+      }
+    },
+    {
+      "id": "random-082",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 54,
+        "sex": "female",
+        "systolicBpMmHg": 161,
+        "totalCholesterol": 232,
+        "hdlCholesterol": 31,
+        "bmi": 23.399999999999999,
+        "egfrMlMin": 123,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.433,
+        "ascvd": 0.3,
+        "hf": 0.172
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.4328280032926685,
+        "ascvd": 0.299962070020312,
+        "hf": 0.1723783469630438
+      }
+    },
+    {
+      "id": "random-083",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 30,
+        "sex": "male",
+        "systolicBpMmHg": 104,
+        "totalCholesterol": 158,
+        "hdlCholesterol": 22,
+        "bmi": 19.899999999999999,
+        "egfrMlMin": 23,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.395,
+        "ascvd": 0.179,
+        "hf": 0.295
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3950609559308503,
+        "ascvd": 0.1791410604689896,
+        "hf": 0.2954425455959673
+      }
+    },
+    {
+      "id": "random-084",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 44,
+        "sex": "male",
+        "systolicBpMmHg": 146,
+        "totalCholesterol": 5.06,
+        "hdlCholesterol": 1.71,
+        "bmi": 34.399999999999999,
+        "egfrMlMin": 106,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.337,
+        "ascvd": 0.192,
+        "hf": 0.307
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3365821223368469,
+        "ascvd": 0.1919134987180618,
+        "hf": 0.3071501460014061
+      }
+    },
+    {
+      "id": "random-085",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 42,
+        "sex": "female",
+        "systolicBpMmHg": 124,
+        "totalCholesterol": 162,
+        "hdlCholesterol": 79,
+        "bmi": 29.899999999999999,
+        "egfrMlMin": 40,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.035,
+        "ascvd": 0.018,
+        "hf": 0.044
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.03466646544407652,
+        "ascvd": 0.01845499530330225,
+        "hf": 0.04384054066607172
+      }
+    },
+    {
+      "id": "random-086",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 36,
+        "sex": "female",
+        "systolicBpMmHg": 148,
+        "totalCholesterol": 301,
+        "hdlCholesterol": 42,
+        "bmi": 25,
+        "egfrMlMin": 125,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.327,
+        "ascvd": 0.241,
+        "hf": 0.061
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3269510187228938,
+        "ascvd": 0.240682448694295,
+        "hf": 0.06098450630702443
+      }
+    },
+    {
+      "id": "random-087",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 68,
+        "sex": "male",
+        "systolicBpMmHg": 92,
+        "totalCholesterol": 4.73,
+        "hdlCholesterol": 1.51,
+        "bmi": 39.799999999999997,
+        "egfrMlMin": 99,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.149,
+        "ascvd": 0.075,
+        "hf": 0.209
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1492319517005121,
+        "ascvd": 0.07480209142684532,
+        "hf": 0.2090341097715734
+      }
+    },
+    {
+      "id": "random-088",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 50,
+        "sex": "male",
+        "systolicBpMmHg": 155,
+        "totalCholesterol": 224,
+        "hdlCholesterol": 49,
+        "bmi": 34.5,
+        "egfrMlMin": 97,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.52,
+        "ascvd": 0.364,
+        "hf": 0.39
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.5202833379960733,
+        "ascvd": 0.364144638862543,
+        "hf": 0.3899242687046706
+      }
+    },
+    {
+      "id": "random-089",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 61,
+        "sex": "female",
+        "systolicBpMmHg": 94,
+        "totalCholesterol": 237,
+        "hdlCholesterol": 76,
+        "bmi": 21,
+        "egfrMlMin": 124,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.045,
+        "ascvd": 0.025,
+        "hf": 0.033
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.04495203951299347,
+        "ascvd": 0.02455215524674646,
+        "hf": 0.03307068441876837
+      }
+    },
+    {
+      "id": "random-090",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 39,
+        "sex": "female",
+        "systolicBpMmHg": 180,
+        "totalCholesterol": 4.34,
+        "hdlCholesterol": 1.9,
+        "bmi": 30,
+        "egfrMlMin": 62,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.174,
+        "ascvd": 0.105,
+        "hf": 0.12
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1735171828402394,
+        "ascvd": 0.1049097802276907,
+        "hf": 0.1204905776491969
+      }
+    },
+    {
+      "id": "random-091",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 64,
+        "sex": "male",
+        "systolicBpMmHg": 121,
+        "totalCholesterol": 181,
+        "hdlCholesterol": 61,
+        "bmi": 35.899999999999999,
+        "egfrMlMin": 61,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.107,
+        "ascvd": 0.065,
+        "hf": 0.104
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1065972998919287,
+        "ascvd": 0.0649585885340363,
+        "hf": 0.1040527619716627
+      }
+    },
+    {
+      "id": "random-092",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 59,
+        "sex": "male",
+        "systolicBpMmHg": 141,
+        "totalCholesterol": 300,
+        "hdlCholesterol": 37,
+        "bmi": 32,
+        "egfrMlMin": 123,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.492,
+        "ascvd": 0.389,
+        "hf": 0.21
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.4924531599164603,
+        "ascvd": 0.38883521848169,
+        "hf": 0.2102305233964088
+      }
+    },
+    {
+      "id": "random-093",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 38,
+        "sex": "female",
+        "systolicBpMmHg": 119,
+        "totalCholesterol": 3.94,
+        "hdlCholesterol": 1.41,
+        "bmi": 36.5,
+        "egfrMlMin": 20,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.112,
+        "ascvd": 0.054,
+        "hf": 0.119
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1115109186774416,
+        "ascvd": 0.05367425108898007,
+        "hf": 0.1191470698750677
+      }
+    },
+    {
+      "id": "random-094",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 31,
+        "sex": "female",
+        "systolicBpMmHg": 101,
+        "totalCholesterol": 157,
+        "hdlCholesterol": 87,
+        "bmi": 24.5,
+        "egfrMlMin": 53,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.013,
+        "ascvd": 0.007,
+        "hf": 0.022
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.01272174883476686,
+        "ascvd": 0.007122537347966351,
+        "hf": 0.02232878171672498
+      }
+    },
+    {
+      "id": "random-095",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 30,
+        "sex": "male",
+        "systolicBpMmHg": 117,
+        "totalCholesterol": 272,
+        "hdlCholesterol": 53,
+        "bmi": 20.5,
+        "egfrMlMin": 116,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.013,
+        "ascvd": 0.01,
+        "hf": 0.003
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.01334888549616393,
+        "ascvd": 0.0104220604290964,
+        "hf": 0.003071799055223139
+      }
+    },
+    {
+      "id": "random-096",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 48,
+        "sex": "male",
+        "systolicBpMmHg": 157,
+        "totalCholesterol": 3.4,
+        "hdlCholesterol": 2.18,
+        "bmi": 22.399999999999999,
+        "egfrMlMin": 85,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.165,
+        "ascvd": 0.08699999999999999,
+        "hf": 0.184
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1649535883428361,
+        "ascvd": 0.08654032899951758,
+        "hf": 0.1838214607401208
+      }
+    },
+    {
+      "id": "random-097",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 78,
+        "sex": "female",
+        "systolicBpMmHg": 147,
+        "totalCholesterol": 179,
+        "hdlCholesterol": 43,
+        "bmi": 31.600000000000001,
+        "egfrMlMin": 113,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.238,
+        "ascvd": 0.138,
+        "hf": 0.141
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.237934725660733,
+        "ascvd": 0.138065160422788,
+        "hf": 0.1413381607684067
+      }
+    },
+    {
+      "id": "random-098",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 56,
+        "sex": "female",
+        "systolicBpMmHg": 170,
+        "totalCholesterol": 226,
+        "hdlCholesterol": 52,
+        "bmi": 33.399999999999999,
+        "egfrMlMin": 61,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.535,
+        "ascvd": 0.376,
+        "hf": 0.406
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.5346077099721399,
+        "ascvd": 0.3760389574984982,
+        "hf": 0.4055755719898893
+      }
+    },
+    {
+      "id": "random-099",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 74,
+        "sex": "male",
+        "systolicBpMmHg": 100,
+        "totalCholesterol": 5.17,
+        "hdlCholesterol": 2.24,
+        "bmi": 33.100000000000001,
+        "egfrMlMin": 21,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.229,
+        "ascvd": 0.1,
+        "hf": 0.296
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2294451404856157,
+        "ascvd": 0.1004102827788986,
+        "hf": 0.2961411998019536
+      }
+    },
+    {
+      "id": "random-100",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 59,
+        "sex": "male",
+        "systolicBpMmHg": 117,
+        "totalCholesterol": 190,
+        "hdlCholesterol": 96,
+        "bmi": 19.100000000000001,
+        "egfrMlMin": 73,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.269,
+        "ascvd": 0.137,
+        "hf": 0.25
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.268713479453614,
+        "ascvd": 0.1372203615883357,
+        "hf": 0.2497217749269361
+      }
+    },
+    {
+      "id": "random-101",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 55,
+        "sex": "female",
+        "systolicBpMmHg": 157,
+        "totalCholesterol": 250,
+        "hdlCholesterol": 72,
+        "bmi": 20,
+        "egfrMlMin": 18,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.391,
+        "ascvd": 0.229,
+        "hf": 0.358
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3911320158747861,
+        "ascvd": 0.2293857096519314,
+        "hf": 0.3579829767526863
+      }
+    },
+    {
+      "id": "random-102",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 32,
+        "sex": "female",
+        "systolicBpMmHg": 132,
+        "totalCholesterol": 4.44,
+        "hdlCholesterol": 2,
+        "bmi": 21.899999999999999,
+        "egfrMlMin": 19,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.121,
+        "ascvd": 0.053,
+        "hf": 0.131
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1210803743999046,
+        "ascvd": 0.05317811667554283,
+        "hf": 0.1312228669779497
+      }
+    },
+    {
+      "id": "random-103",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 32,
+        "sex": "male",
+        "systolicBpMmHg": 129,
+        "totalCholesterol": 220,
+        "hdlCholesterol": 94,
+        "bmi": 30.100000000000001,
+        "egfrMlMin": 65,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.005,
+        "ascvd": 0.003,
+        "hf": 0.002
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.004618664975192806,
+        "ascvd": 0.002969410118925521,
+        "hf": 0.002369818610287032
+      }
+    },
+    {
+      "id": "random-104",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 49,
+        "sex": "male",
+        "systolicBpMmHg": 123,
+        "totalCholesterol": 314,
+        "hdlCholesterol": 52,
+        "bmi": 31,
+        "egfrMlMin": 74,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.285,
+        "ascvd": 0.214,
+        "hf": 0.12
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2853853331137735,
+        "ascvd": 0.2144326140766312,
+        "hf": 0.1203420913575305
+      }
+    },
+    {
+      "id": "random-105",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 59,
+        "sex": "female",
+        "systolicBpMmHg": 108,
+        "totalCholesterol": 6.99,
+        "hdlCholesterol": 1.26,
+        "bmi": 22.5,
+        "egfrMlMin": 50,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.125,
+        "ascvd": 0.08400000000000001,
+        "hf": 0.059
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1245897178500052,
+        "ascvd": 0.08434189894412925,
+        "hf": 0.05907802173044593
+      }
+    },
+    {
+      "id": "random-106",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 31,
+        "sex": "female",
+        "systolicBpMmHg": 155,
+        "totalCholesterol": 318,
+        "hdlCholesterol": 86,
+        "bmi": 36.700000000000003,
+        "egfrMlMin": 83,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.386,
+        "ascvd": 0.263,
+        "hf": 0.372
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3859950338169437,
+        "ascvd": 0.2630450946677674,
+        "hf": 0.372251466235347
+      }
+    },
+    {
+      "id": "random-107",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 65,
+        "sex": "male",
+        "systolicBpMmHg": 133,
+        "totalCholesterol": 138,
+        "hdlCholesterol": 100,
+        "bmi": 36.5,
+        "egfrMlMin": 124,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.053,
+        "ascvd": 0.024,
+        "hf": 0.08799999999999999
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.05328232134035612,
+        "ascvd": 0.02386857094812736,
+        "hf": 0.08821482292032524
+      }
+    },
+    {
+      "id": "random-108",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 49,
+        "sex": "male",
+        "systolicBpMmHg": 159,
+        "totalCholesterol": 6.73,
+        "hdlCholesterol": 2.34,
+        "bmi": 32,
+        "egfrMlMin": 97,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.237,
+        "ascvd": 0.149,
+        "hf": 0.165
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2368465233582779,
+        "ascvd": 0.148981273886312,
+        "hf": 0.1651835772766601
+      }
+    },
+    {
+      "id": "random-109",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 72,
+        "sex": "female",
+        "systolicBpMmHg": 101,
+        "totalCholesterol": 230,
+        "hdlCholesterol": 22,
+        "bmi": 29,
+        "egfrMlMin": 124,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.157,
+        "ascvd": 0.106,
+        "hf": 0.078
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1569601791005385,
+        "ascvd": 0.1057628056663816,
+        "hf": 0.07764917802575935
+      }
+    },
+    {
+      "id": "random-110",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 45,
+        "sex": "female",
+        "systolicBpMmHg": 109,
+        "totalCholesterol": 263,
+        "hdlCholesterol": 67,
+        "bmi": 19.399999999999999,
+        "egfrMlMin": 69,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.212,
+        "ascvd": 0.137,
+        "hf": 0.113
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2116376651532293,
+        "ascvd": 0.1366101654230456,
+        "hf": 0.1133999203737354
+      }
+    },
+    {
+      "id": "random-111",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 43,
+        "sex": "male",
+        "systolicBpMmHg": 117,
+        "totalCholesterol": 3.91,
+        "hdlCholesterol": 1.52,
+        "bmi": 18.5,
+        "egfrMlMin": 72,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.014,
+        "ascvd": 0.01,
+        "hf": 0.01
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.01439467717880981,
+        "ascvd": 0.009554529703896857,
+        "hf": 0.00999177543148246
+      }
+    },
+    {
+      "id": "random-112",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 44,
+        "sex": "male",
+        "systolicBpMmHg": 128,
+        "totalCholesterol": 304,
+        "hdlCholesterol": 67,
+        "bmi": 36.600000000000001,
+        "egfrMlMin": 140,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.182,
+        "ascvd": 0.13,
+        "hf": 0.076
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1823944677772394,
+        "ascvd": 0.1295546063181246,
+        "hf": 0.07583374588984668
+      }
+    },
+    {
+      "id": "random-113",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 79,
+        "sex": "female",
+        "systolicBpMmHg": 137,
+        "totalCholesterol": 219,
+        "hdlCholesterol": 52,
+        "bmi": 28.899999999999999,
+        "egfrMlMin": 24,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.401,
+        "ascvd": 0.209,
+        "hf": 0.31
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.401056970895291,
+        "ascvd": 0.2094879693531152,
+        "hf": 0.3103751519196382
+      }
+    },
+    {
+      "id": "random-114",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 56,
+        "sex": "female",
+        "systolicBpMmHg": 162,
+        "totalCholesterol": 4.18,
+        "hdlCholesterol": 2.42,
+        "bmi": 24.800000000000001,
+        "egfrMlMin": 137,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.16,
+        "ascvd": 0.089,
+        "hf": 0.157
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1601670721677955,
+        "ascvd": 0.08883768806965595,
+        "hf": 0.1574865124985332
+      }
+    },
+    {
+      "id": "random-115",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 66,
+        "sex": "male",
+        "systolicBpMmHg": 171,
+        "totalCholesterol": 154,
+        "hdlCholesterol": 70,
+        "bmi": 23,
+        "egfrMlMin": 63,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.161,
+        "ascvd": 0.08599999999999999,
+        "hf": 0.131
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1606427512614929,
+        "ascvd": 0.08567512985609406,
+        "hf": 0.1305569918519227
+      }
+    },
+    {
+      "id": "random-116",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 37,
+        "sex": "male",
+        "systolicBpMmHg": 139,
+        "totalCholesterol": 268,
+        "hdlCholesterol": 95,
+        "bmi": 37.899999999999999,
+        "egfrMlMin": 102,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.203,
+        "ascvd": 0.118,
+        "hf": 0.215
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2030370767306407,
+        "ascvd": 0.1180501130637166,
+        "hf": 0.2147456975356116
+      }
+    },
+    {
+      "id": "random-117",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 79,
+        "sex": "female",
+        "systolicBpMmHg": 115,
+        "totalCholesterol": 7.38,
+        "hdlCholesterol": 1.43,
+        "bmi": 26.100000000000001,
+        "egfrMlMin": 108,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.219,
+        "ascvd": 0.162,
+        "hf": 0.153
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2190951400914044,
+        "ascvd": 0.1622417423262319,
+        "hf": 0.1530135317681813
+      }
+    },
+    {
+      "id": "random-118",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 55,
+        "sex": "female",
+        "systolicBpMmHg": 132,
+        "totalCholesterol": 181,
+        "hdlCholesterol": 91,
+        "bmi": 26.300000000000001,
+        "egfrMlMin": 134,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.093,
+        "ascvd": 0.055,
+        "hf": 0.08699999999999999
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.09266735735064148,
+        "ascvd": 0.05477084885262899,
+        "hf": 0.08673336015450699
+      }
+    },
+    {
+      "id": "random-119",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 64,
+        "sex": "male",
+        "systolicBpMmHg": 135,
+        "totalCholesterol": 154,
+        "hdlCholesterol": 77,
+        "bmi": 28.5,
+        "egfrMlMin": 97,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.054,
+        "ascvd": 0.029,
+        "hf": 0.042
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.05376244145905588,
+        "ascvd": 0.02944502266114803,
+        "hf": 0.04217814885822922
+      }
+    },
+    {
+      "id": "random-120",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 37,
+        "sex": "male",
+        "systolicBpMmHg": 92,
+        "totalCholesterol": 7.1,
+        "hdlCholesterol": 2.01,
+        "bmi": 23,
+        "egfrMlMin": 128,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.18,
+        "ascvd": 0.094,
+        "hf": 0.114
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1803079611822924,
+        "ascvd": 0.09390150295406328,
+        "hf": 0.1143196367725109
+      }
+    },
+    {
+      "id": "random-121",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 51,
+        "sex": "female",
+        "systolicBpMmHg": 171,
+        "totalCholesterol": 198,
+        "hdlCholesterol": 69,
+        "bmi": 24.5,
+        "egfrMlMin": 137,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.038,
+        "ascvd": 0.024,
+        "hf": 0.017
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.03786694099590297,
+        "ascvd": 0.0241451153391144,
+        "hf": 0.01740636846183998
+      }
+    },
+    {
+      "id": "random-122",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 57,
+        "sex": "female",
+        "systolicBpMmHg": 93,
+        "totalCholesterol": 144,
+        "hdlCholesterol": 100,
+        "bmi": 24.199999999999999,
+        "egfrMlMin": 88,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.103,
+        "ascvd": 0.047,
+        "hf": 0.149
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1028183916396805,
+        "ascvd": 0.04718964431105531,
+        "hf": 0.1490275003534295
+      }
+    },
+    {
+      "id": "random-123",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 75,
+        "sex": "male",
+        "systolicBpMmHg": 142,
+        "totalCholesterol": 5.26,
+        "hdlCholesterol": 0.78,
+        "bmi": 32.799999999999997,
+        "egfrMlMin": 64,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.213,
+        "ascvd": 0.153,
+        "hf": 0.133
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2132017482889798,
+        "ascvd": 0.1525011740376211,
+        "hf": 0.1327229030776851
+      }
+    },
+    {
+      "id": "random-124",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 45,
+        "sex": "male",
+        "systolicBpMmHg": 102,
+        "totalCholesterol": 310,
+        "hdlCholesterol": 81,
+        "bmi": 22.800000000000001,
+        "egfrMlMin": 118,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.185,
+        "ascvd": 0.113,
+        "hf": 0.095
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1846257203789214,
+        "ascvd": 0.1129769344803516,
+        "hf": 0.09460774177294569
+      }
+    },
+    {
+      "id": "random-125",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 37,
+        "sex": "female",
+        "systolicBpMmHg": 155,
+        "totalCholesterol": 300,
+        "hdlCholesterol": 71,
+        "bmi": 39.600000000000001,
+        "egfrMlMin": 102,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.041,
+        "ascvd": 0.029,
+        "hf": 0.024
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.04097256691104098,
+        "ascvd": 0.02916724187646212,
+        "hf": 0.02390457301522485
+      }
+    },
+    {
+      "id": "random-126",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 56,
+        "sex": "female",
+        "systolicBpMmHg": 166,
+        "totalCholesterol": 5.64,
+        "hdlCholesterol": 2.01,
+        "bmi": 37.799999999999997,
+        "egfrMlMin": 68,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.259,
+        "ascvd": 0.167,
+        "hf": 0.26
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2589316644426499,
+        "ascvd": 0.1666533086459713,
+        "hf": 0.2601907756200239
+      }
+    },
+    {
+      "id": "random-127",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 40,
+        "sex": "male",
+        "systolicBpMmHg": 150,
+        "totalCholesterol": 133,
+        "hdlCholesterol": 59,
+        "bmi": 37.700000000000003,
+        "egfrMlMin": 114,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.076,
+        "ascvd": 0.042,
+        "hf": 0.127
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.07576349746912563,
+        "ascvd": 0.04245347701459601,
+        "hf": 0.1272753766260214
+      }
+    },
+    {
+      "id": "random-128",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 48,
+        "sex": "male",
+        "systolicBpMmHg": 114,
+        "totalCholesterol": 196,
+        "hdlCholesterol": 97,
+        "bmi": 33.299999999999997,
+        "egfrMlMin": 62,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.081,
+        "ascvd": 0.046,
+        "hf": 0.089
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.08099996533898376,
+        "ascvd": 0.04609128601897621,
+        "hf": 0.08858503929543253
+      }
+    },
+    {
+      "id": "random-129",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 73,
+        "sex": "female",
+        "systolicBpMmHg": 111,
+        "totalCholesterol": 8.27,
+        "hdlCholesterol": 0.89,
+        "bmi": 23.899999999999999,
+        "egfrMlMin": 104,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.11,
+        "ascvd": 0.094,
+        "hf": 0.051
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1098485879585521,
+        "ascvd": 0.0935960645294364,
+        "hf": 0.05122132414114841
+      }
+    },
+    {
+      "id": "random-130",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 34,
+        "sex": "female",
+        "systolicBpMmHg": 167,
+        "totalCholesterol": 172,
+        "hdlCholesterol": 22,
+        "bmi": 25.800000000000001,
+        "egfrMlMin": 44,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.668,
+        "ascvd": 0.506,
+        "hf": 0.378
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.6684149598963059,
+        "ascvd": 0.5064927336283844,
+        "hf": 0.3780513255326043
+      }
+    },
+    {
+      "id": "random-131",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 41,
+        "sex": "male",
+        "systolicBpMmHg": 98,
+        "totalCholesterol": 203,
+        "hdlCholesterol": 27,
+        "bmi": 36.799999999999997,
+        "egfrMlMin": 71,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.047,
+        "ascvd": 0.03,
+        "hf": 0.022
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.04698488771841673,
+        "ascvd": 0.03013604594091754,
+        "hf": 0.02158095578367732
+      }
+    },
+    {
+      "id": "random-132",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 32,
+        "sex": "male",
+        "systolicBpMmHg": 145,
+        "totalCholesterol": 5.89,
+        "hdlCholesterol": 1.36,
+        "bmi": 30.699999999999999,
+        "egfrMlMin": 93,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.104,
+        "ascvd": 0.07099999999999999,
+        "hf": 0.037
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.103558491304216,
+        "ascvd": 0.07059926240185758,
+        "hf": 0.0370301451293426
+      }
+    },
+    {
+      "id": "random-133",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 56,
+        "sex": "female",
+        "systolicBpMmHg": 110,
+        "totalCholesterol": 205,
+        "hdlCholesterol": 32,
+        "bmi": 20.699999999999999,
+        "egfrMlMin": 19,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.226,
+        "ascvd": 0.107,
+        "hf": 0.118
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2256735654705161,
+        "ascvd": 0.1066700075809758,
+        "hf": 0.1177300916670458
+      }
+    },
+    {
+      "id": "random-134",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 51,
+        "sex": "female",
+        "systolicBpMmHg": 135,
+        "totalCholesterol": 282,
+        "hdlCholesterol": 40,
+        "bmi": 24.5,
+        "egfrMlMin": 137,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.349,
+        "ascvd": 0.235,
+        "hf": 0.134
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3494040273289285,
+        "ascvd": 0.2353539410213218,
+        "hf": 0.1343307597151114
+      }
+    },
+    {
+      "id": "random-135",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 43,
+        "sex": "male",
+        "systolicBpMmHg": 170,
+        "totalCholesterol": 6.07,
+        "hdlCholesterol": 1.93,
+        "bmi": 18.899999999999999,
+        "egfrMlMin": 57,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.225,
+        "ascvd": 0.131,
+        "hf": 0.177
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2254471920658198,
+        "ascvd": 0.1305885129595098,
+        "hf": 0.1768734360896959
+      }
+    },
+    {
+      "id": "random-136",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 34,
+        "sex": "male",
+        "systolicBpMmHg": 133,
+        "totalCholesterol": 262,
+        "hdlCholesterol": 69,
+        "bmi": 18.5,
+        "egfrMlMin": 125,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.07199999999999999,
+        "ascvd": 0.049,
+        "hf": 0.022
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.07214282807819233,
+        "ascvd": 0.04902891715721702,
+        "hf": 0.02220689536913299
+      }
+    },
+    {
+      "id": "random-137",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 47,
+        "sex": "female",
+        "systolicBpMmHg": 121,
+        "totalCholesterol": 229,
+        "hdlCholesterol": 79,
+        "bmi": 24.300000000000001,
+        "egfrMlMin": 71,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.014,
+        "ascvd": 0.008999999999999999,
+        "hf": 0.008999999999999999
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.01387551552477204,
+        "ascvd": 0.008973465594058375,
+        "hf": 0.008525752133257914
+      }
+    },
+    {
+      "id": "random-138",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 37,
+        "sex": "female",
+        "systolicBpMmHg": 92,
+        "totalCholesterol": 3.58,
+        "hdlCholesterol": 0.98,
+        "bmi": 28.100000000000001,
+        "egfrMlMin": 37,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.147,
+        "ascvd": 0.06,
+        "hf": 0.091
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1474263689389943,
+        "ascvd": 0.05959674668884338,
+        "hf": 0.09078552735317472
+      }
+    },
+    {
+      "id": "random-139",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 51,
+        "sex": "male",
+        "systolicBpMmHg": 117,
+        "totalCholesterol": 236,
+        "hdlCholesterol": 81,
+        "bmi": 27.699999999999999,
+        "egfrMlMin": 106,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.076,
+        "ascvd": 0.045,
+        "hf": 0.046
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.07632085090104514,
+        "ascvd": 0.04546822433706857,
+        "hf": 0.04634013006448517
+      }
+    },
+    {
+      "id": "random-140",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 48,
+        "sex": "male",
+        "systolicBpMmHg": 107,
+        "totalCholesterol": 299,
+        "hdlCholesterol": 78,
+        "bmi": 31.199999999999999,
+        "egfrMlMin": 105,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.35,
+        "ascvd": 0.234,
+        "hf": 0.211
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3503516242534152,
+        "ascvd": 0.2343193315880243,
+        "hf": 0.2111289029175019
+      }
+    },
+    {
+      "id": "random-141",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 74,
+        "sex": "female",
+        "systolicBpMmHg": 157,
+        "totalCholesterol": 5.93,
+        "hdlCholesterol": 2.43,
+        "bmi": 19.100000000000001,
+        "egfrMlMin": 134,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.184,
+        "ascvd": 0.106,
+        "hf": 0.126
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1838353838375719,
+        "ascvd": 0.1055218613849079,
+        "hf": 0.1260077270022809
+      }
+    },
+    {
+      "id": "random-142",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 59,
+        "sex": "female",
+        "systolicBpMmHg": 128,
+        "totalCholesterol": 286,
+        "hdlCholesterol": 81,
+        "bmi": 38,
+        "egfrMlMin": 106,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.215,
+        "ascvd": 0.133,
+        "hf": 0.22
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2149229386702639,
+        "ascvd": 0.1325198786911215,
+        "hf": 0.2200327187734207
+      }
+    },
+    {
+      "id": "random-143",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 59,
+        "sex": "male",
+        "systolicBpMmHg": 153,
+        "totalCholesterol": 312,
+        "hdlCholesterol": 22,
+        "bmi": 34.700000000000003,
+        "egfrMlMin": 39,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.312,
+        "ascvd": 0.24,
+        "hf": 0.119
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3115627906502051,
+        "ascvd": 0.2396927389979098,
+        "hf": 0.1186728263027011
+      }
+    },
+    {
+      "id": "random-144",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 36,
+        "sex": "male",
+        "systolicBpMmHg": 169,
+        "totalCholesterol": 7.37,
+        "hdlCholesterol": 0.86,
+        "bmi": 34.799999999999997,
+        "egfrMlMin": 137,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.42,
+        "ascvd": 0.312,
+        "hf": 0.12
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.4203272170785715,
+        "ascvd": 0.3124776640540532,
+        "hf": 0.1195862999206273
+      }
+    },
+    {
+      "id": "random-145",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 59,
+        "sex": "female",
+        "systolicBpMmHg": 123,
+        "totalCholesterol": 149,
+        "hdlCholesterol": 66,
+        "bmi": 27.600000000000001,
+        "egfrMlMin": 91,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.036,
+        "ascvd": 0.02,
+        "hf": 0.025
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.03642097703296152,
+        "ascvd": 0.0199383338973476,
+        "hf": 0.02455256104006352
+      }
+    },
+    {
+      "id": "random-146",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 54,
+        "sex": "female",
+        "systolicBpMmHg": 167,
+        "totalCholesterol": 205,
+        "hdlCholesterol": 43,
+        "bmi": 19.5,
+        "egfrMlMin": 93,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.393,
+        "ascvd": 0.264,
+        "hf": 0.171
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3931366575795338,
+        "ascvd": 0.2643418149948262,
+        "hf": 0.1708446686246672
+      }
+    },
+    {
+      "id": "random-147",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 35,
+        "sex": "male",
+        "systolicBpMmHg": 129,
+        "totalCholesterol": 3.99,
+        "hdlCholesterol": 1.57,
+        "bmi": 28.399999999999999,
+        "egfrMlMin": 125,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.005,
+        "ascvd": 0.004,
+        "hf": 0.003
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.005260013344538958,
+        "ascvd": 0.003711101435067185,
+        "hf": 0.002832439301535828
+      }
+    },
+    {
+      "id": "random-148",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 55,
+        "sex": "male",
+        "systolicBpMmHg": 158,
+        "totalCholesterol": 279,
+        "hdlCholesterol": 88,
+        "bmi": 23,
+        "egfrMlMin": 114,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.424,
+        "ascvd": 0.283,
+        "hf": 0.328
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.4242196407989512,
+        "ascvd": 0.2829306341859077,
+        "hf": 0.3276429974585193
+      }
+    },
+    {
+      "id": "random-149",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 72,
+        "sex": "female",
+        "systolicBpMmHg": 133,
+        "totalCholesterol": 291,
+        "hdlCholesterol": 93,
+        "bmi": 22.899999999999999,
+        "egfrMlMin": 100,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.145,
+        "ascvd": 0.1,
+        "hf": 0.117
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1449407402002055,
+        "ascvd": 0.1004899135911967,
+        "hf": 0.1174281440826336
+      }
+    },
+    {
+      "id": "random-150",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 31,
+        "sex": "female",
+        "systolicBpMmHg": 130,
+        "totalCholesterol": 4.73,
+        "hdlCholesterol": 0.8,
+        "bmi": 30.5,
+        "egfrMlMin": 117,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.112,
+        "ascvd": 0.07099999999999999,
+        "hf": 0.03
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1115166645778478,
+        "ascvd": 0.07098705170129516,
+        "hf": 0.0296738313854232
+      }
+    },
+    {
+      "id": "random-151",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 33,
+        "sex": "male",
+        "systolicBpMmHg": 134,
+        "totalCholesterol": 311,
+        "hdlCholesterol": 30,
+        "bmi": 20.800000000000001,
+        "egfrMlMin": 78,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.07000000000000001,
+        "ascvd": 0.056,
+        "hf": 0.007
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.07034257566873572,
+        "ascvd": 0.05605223690393125,
+        "hf": 0.007251590728769514
+      }
+    },
+    {
+      "id": "random-152",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 51,
+        "sex": "male",
+        "systolicBpMmHg": 111,
+        "totalCholesterol": 285,
+        "hdlCholesterol": 67,
+        "bmi": 34.200000000000003,
+        "egfrMlMin": 84,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.263,
+        "ascvd": 0.173,
+        "hf": 0.175
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2626618320198395,
+        "ascvd": 0.1727597635557242,
+        "hf": 0.1746385577528295
+      }
+    },
+    {
+      "id": "random-153",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 55,
+        "sex": "female",
+        "systolicBpMmHg": 128,
+        "totalCholesterol": 4.2,
+        "hdlCholesterol": 1.87,
+        "bmi": 32.399999999999999,
+        "egfrMlMin": 62,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.02,
+        "ascvd": 0.013,
+        "hf": 0.016
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.02000238282173969,
+        "ascvd": 0.01255944940669044,
+        "hf": 0.01621414895996885
+      }
+    },
+    {
+      "id": "random-154",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 49,
+        "sex": "female",
+        "systolicBpMmHg": 94,
+        "totalCholesterol": 172,
+        "hdlCholesterol": 89,
+        "bmi": 19.800000000000001,
+        "egfrMlMin": 78,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.092,
+        "ascvd": 0.039,
+        "hf": 0.094
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.09243931463621145,
+        "ascvd": 0.03892490486527067,
+        "hf": 0.09445320362712277
+      }
+    },
+    {
+      "id": "random-155",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 33,
+        "sex": "male",
+        "systolicBpMmHg": 151,
+        "totalCholesterol": 296,
+        "hdlCholesterol": 36,
+        "bmi": 29.5,
+        "egfrMlMin": 76,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.063,
+        "ascvd": 0.051,
+        "hf": 0.012
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.0628306280434051,
+        "ascvd": 0.050744955333581,
+        "hf": 0.01153890082922753
+      }
+    },
+    {
+      "id": "random-156",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 58,
+        "sex": "male",
+        "systolicBpMmHg": 161,
+        "totalCholesterol": 3.66,
+        "hdlCholesterol": 0.73,
+        "bmi": 19.300000000000001,
+        "egfrMlMin": 87,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.47,
+        "ascvd": 0.296,
+        "hf": 0.256
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.470138004995933,
+        "ascvd": 0.2959788186711634,
+        "hf": 0.2562144764729715
+      }
+    },
+    {
+      "id": "random-157",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 61,
+        "sex": "female",
+        "systolicBpMmHg": 96,
+        "totalCholesterol": 192,
+        "hdlCholesterol": 69,
+        "bmi": 23.800000000000001,
+        "egfrMlMin": 130,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.06900000000000001,
+        "ascvd": 0.036,
+        "hf": 0.044
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.06900416847983795,
+        "ascvd": 0.03618712127260153,
+        "hf": 0.04412841860038397
+      }
+    },
+    {
+      "id": "random-158",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 39,
+        "sex": "female",
+        "systolicBpMmHg": 138,
+        "totalCholesterol": 254,
+        "hdlCholesterol": 86,
+        "bmi": 37.100000000000001,
+        "egfrMlMin": 15,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.448,
+        "ascvd": 0.246,
+        "hf": 0.603
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.4478548620211352,
+        "ascvd": 0.2463470704549089,
+        "hf": 0.6025522289535781
+      }
+    },
+    {
+      "id": "random-159",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 59,
+        "sex": "male",
+        "systolicBpMmHg": 154,
+        "totalCholesterol": 4.58,
+        "hdlCholesterol": 1.08,
+        "bmi": 29.800000000000001,
+        "egfrMlMin": 30,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.306,
+        "ascvd": 0.157,
+        "hf": 0.217
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3057814585019289,
+        "ascvd": 0.1572701622905291,
+        "hf": 0.2169932169662105
+      }
+    },
+    {
+      "id": "random-160",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 41,
+        "sex": "male",
+        "systolicBpMmHg": 143,
+        "totalCholesterol": 203,
+        "hdlCholesterol": 47,
+        "bmi": 19.899999999999999,
+        "egfrMlMin": 140,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.242,
+        "ascvd": 0.15,
+        "hf": 0.103
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2420505252459963,
+        "ascvd": 0.1498451647523584,
+        "hf": 0.1034720759834479
+      }
+    },
+    {
+      "id": "random-161",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 75,
+        "sex": "female",
+        "systolicBpMmHg": 172,
+        "totalCholesterol": 146,
+        "hdlCholesterol": 32,
+        "bmi": 35.5,
+        "egfrMlMin": 71,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.216,
+        "ascvd": 0.121,
+        "hf": 0.145
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2158492937580288,
+        "ascvd": 0.1209945131630868,
+        "hf": 0.1452014924368056
+      }
+    },
+    {
+      "id": "random-162",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 44,
+        "sex": "female",
+        "systolicBpMmHg": 159,
+        "totalCholesterol": 5.37,
+        "hdlCholesterol": 2.04,
+        "bmi": 37.700000000000003,
+        "egfrMlMin": 87,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.12,
+        "ascvd": 0.08,
+        "hf": 0.126
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1197525804744839,
+        "ascvd": 0.07977270461377947,
+        "hf": 0.1263661960177331
+      }
+    },
+    {
+      "id": "random-163",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 37,
+        "sex": "male",
+        "systolicBpMmHg": 101,
+        "totalCholesterol": 154,
+        "hdlCholesterol": 30,
+        "bmi": 25.600000000000001,
+        "egfrMlMin": 138,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.01,
+        "ascvd": 0.007,
+        "hf": 0.003
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.009762134912326692,
+        "ascvd": 0.006703996004793639,
+        "hf": 0.002633334382639693
+      }
+    },
+    {
+      "id": "random-164",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 35,
+        "sex": "male",
+        "systolicBpMmHg": 120,
+        "totalCholesterol": 286,
+        "hdlCholesterol": 44,
+        "bmi": 34.799999999999997,
+        "egfrMlMin": 136,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.19,
+        "ascvd": 0.142,
+        "hf": 0.05
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1898448527011097,
+        "ascvd": 0.1415156965353645,
+        "hf": 0.05041164239198494
+      }
+    },
+    {
+      "id": "random-165",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 49,
+        "sex": "female",
+        "systolicBpMmHg": 102,
+        "totalCholesterol": 6.83,
+        "hdlCholesterol": 1.85,
+        "bmi": 24.399999999999999,
+        "egfrMlMin": 137,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.081,
+        "ascvd": 0.047,
+        "hf": 0.052
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.08106116501995886,
+        "ascvd": 0.04694821940932328,
+        "hf": 0.05226430642132643
+      }
+    },
+    {
+      "id": "random-166",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 54,
+        "sex": "female",
+        "systolicBpMmHg": 156,
+        "totalCholesterol": 263,
+        "hdlCholesterol": 94,
+        "bmi": 25.5,
+        "egfrMlMin": 83,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.182,
+        "ascvd": 0.115,
+        "hf": 0.141
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1819513578353472,
+        "ascvd": 0.1146329974597087,
+        "hf": 0.1405585329938017
+      }
+    },
+    {
+      "id": "random-167",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 76,
+        "sex": "male",
+        "systolicBpMmHg": 111,
+        "totalCholesterol": 300,
+        "hdlCholesterol": 60,
+        "bmi": 36.700000000000003,
+        "egfrMlMin": 136,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.194,
+        "ascvd": 0.158,
+        "hf": 0.187
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1943015813983223,
+        "ascvd": 0.1575596394319537,
+        "hf": 0.1865986924595437
+      }
+    },
+    {
+      "id": "random-168",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 57,
+        "sex": "male",
+        "systolicBpMmHg": 127,
+        "totalCholesterol": 6.17,
+        "hdlCholesterol": 1.71,
+        "bmi": 34.200000000000003,
+        "egfrMlMin": 116,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.312,
+        "ascvd": 0.203,
+        "hf": 0.254
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3124110539090478,
+        "ascvd": 0.2034930770498521,
+        "hf": 0.2544714247359787
+      }
+    },
+    {
+      "id": "random-169",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 38,
+        "sex": "female",
+        "systolicBpMmHg": 101,
+        "totalCholesterol": 191,
+        "hdlCholesterol": 86,
+        "bmi": 34.100000000000001,
+        "egfrMlMin": 24,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.02,
+        "ascvd": 0.011,
+        "hf": 0.038
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.01993358222966995,
+        "ascvd": 0.01053653434661153,
+        "hf": 0.03765477017336265
+      }
+    },
+    {
+      "id": "random-170",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 47,
+        "sex": "female",
+        "systolicBpMmHg": 172,
+        "totalCholesterol": 315,
+        "hdlCholesterol": 68,
+        "bmi": 19.699999999999999,
+        "egfrMlMin": 50,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.572,
+        "ascvd": 0.436,
+        "hf": 0.393
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.5721870039409825,
+        "ascvd": 0.4358715603004684,
+        "hf": 0.3928041187894038
+      }
+    },
+    {
+      "id": "random-171",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 60,
+        "sex": "male",
+        "systolicBpMmHg": 102,
+        "totalCholesterol": 3.53,
+        "hdlCholesterol": 2.36,
+        "bmi": 31.399999999999999,
+        "egfrMlMin": 52,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.046,
+        "ascvd": 0.019,
+        "hf": 0.06
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.0456504839824237,
+        "ascvd": 0.01913327277974129,
+        "hf": 0.06020891851826488
+      }
+    },
+    {
+      "id": "random-172",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 42,
+        "sex": "male",
+        "systolicBpMmHg": 127,
+        "totalCholesterol": 240,
+        "hdlCholesterol": 34,
+        "bmi": 20.199999999999999,
+        "egfrMlMin": 42,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.393,
+        "ascvd": 0.242,
+        "hf": 0.17
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3930778617084162,
+        "ascvd": 0.2416529347732417,
+        "hf": 0.1699772445665179
+      }
+    },
+    {
+      "id": "random-173",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 49,
+        "sex": "female",
+        "systolicBpMmHg": 118,
+        "totalCholesterol": 263,
+        "hdlCholesterol": 82,
+        "bmi": 33.700000000000003,
+        "egfrMlMin": 109,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.028,
+        "ascvd": 0.017,
+        "hf": 0.02
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.02801550154371183,
+        "ascvd": 0.01692211636519159,
+        "hf": 0.02008688282887092
+      }
+    },
+    {
+      "id": "random-174",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 52,
+        "sex": "female",
+        "systolicBpMmHg": 168,
+        "totalCholesterol": 5.38,
+        "hdlCholesterol": 2.21,
+        "bmi": 24.5,
+        "egfrMlMin": 65,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.219,
+        "ascvd": 0.129,
+        "hf": 0.162
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2194036559934533,
+        "ascvd": 0.1290952462545483,
+        "hf": 0.1619158113173983
+      }
+    },
+    {
+      "id": "random-175",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 69,
+        "sex": "male",
+        "systolicBpMmHg": 129,
+        "totalCholesterol": 319,
+        "hdlCholesterol": 66,
+        "bmi": 26.899999999999999,
+        "egfrMlMin": 25,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.347,
+        "ascvd": 0.227,
+        "hf": 0.209
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3467572953640665,
+        "ascvd": 0.2271469848671694,
+        "hf": 0.2087755700660089
+      }
+    },
+    {
+      "id": "random-176",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 37,
+        "sex": "male",
+        "systolicBpMmHg": 152,
+        "totalCholesterol": 262,
+        "hdlCholesterol": 51,
+        "bmi": 35.299999999999997,
+        "egfrMlMin": 82,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.199,
+        "ascvd": 0.142,
+        "hf": 0.091
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1986399610157845,
+        "ascvd": 0.1418167178297176,
+        "hf": 0.09140872710160618
+      }
+    },
+    {
+      "id": "random-177",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 38,
+        "sex": "female",
+        "systolicBpMmHg": 163,
+        "totalCholesterol": 7.09,
+        "hdlCholesterol": 1.63,
+        "bmi": 29.100000000000001,
+        "egfrMlMin": 50,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.324,
+        "ascvd": 0.224,
+        "hf": 0.175
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3242612779307513,
+        "ascvd": 0.223838050729015,
+        "hf": 0.1752324983166588
+      }
+    },
+    {
+      "id": "random-178",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 32,
+        "sex": "female",
+        "systolicBpMmHg": 139,
+        "totalCholesterol": 241,
+        "hdlCholesterol": 85,
+        "bmi": 35,
+        "egfrMlMin": 73,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.064,
+        "ascvd": 0.044,
+        "hf": 0.061
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.06406550391256242,
+        "ascvd": 0.04377631380027559,
+        "hf": 0.06146390941214307
+      }
+    },
+    {
+      "id": "random-179",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 67,
+        "sex": "male",
+        "systolicBpMmHg": 158,
+        "totalCholesterol": 315,
+        "hdlCholesterol": 42,
+        "bmi": 28.5,
+        "egfrMlMin": 48,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.389,
+        "ascvd": 0.3,
+        "hf": 0.166
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3889484800092299,
+        "ascvd": 0.2996791153953451,
+        "hf": 0.165628545912843
+      }
+    },
+    {
+      "id": "random-180",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 38,
+        "sex": "male",
+        "systolicBpMmHg": 131,
+        "totalCholesterol": 5.19,
+        "hdlCholesterol": 1.66,
+        "bmi": 25.300000000000001,
+        "egfrMlMin": 23,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.382,
+        "ascvd": 0.163,
+        "hf": 0.346
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3822712810510336,
+        "ascvd": 0.1634451317866585,
+        "hf": 0.3459025591597327
+      }
+    },
+    {
+      "id": "random-181",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 68,
+        "sex": "female",
+        "systolicBpMmHg": 150,
+        "totalCholesterol": 245,
+        "hdlCholesterol": 30,
+        "bmi": 30.100000000000001,
+        "egfrMlMin": 94,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.185,
+        "ascvd": 0.134,
+        "hf": 0.08699999999999999
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1853284901643308,
+        "ascvd": 0.1336601071943968,
+        "hf": 0.08711077647390381
+      }
+    },
+    {
+      "id": "random-182",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 59,
+        "sex": "female",
+        "systolicBpMmHg": 125,
+        "totalCholesterol": 166,
+        "hdlCholesterol": 69,
+        "bmi": 21.800000000000001,
+        "egfrMlMin": 134,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.184,
+        "ascvd": 0.098,
+        "hf": 0.128
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1844178021563476,
+        "ascvd": 0.09848168704534546,
+        "hf": 0.1281664718516861
+      }
+    },
+    {
+      "id": "random-183",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 72,
+        "sex": "male",
+        "systolicBpMmHg": 114,
+        "totalCholesterol": 3.52,
+        "hdlCholesterol": 1.11,
+        "bmi": 30.300000000000001,
+        "egfrMlMin": 76,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.197,
+        "ascvd": 0.11,
+        "hf": 0.134
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1971842727859333,
+        "ascvd": 0.1100232015169698,
+        "hf": 0.1338213323395633
+      }
+    },
+    {
+      "id": "random-184",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 44,
+        "sex": "male",
+        "systolicBpMmHg": 175,
+        "totalCholesterol": 265,
+        "hdlCholesterol": 39,
+        "bmi": 30.800000000000001,
+        "egfrMlMin": 127,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.47,
+        "ascvd": 0.35,
+        "hf": 0.172
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.4700825107410235,
+        "ascvd": 0.3502661445832487,
+        "hf": 0.1721261286852423
+      }
+    },
+    {
+      "id": "random-185",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 34,
+        "sex": "female",
+        "systolicBpMmHg": 146,
+        "totalCholesterol": 169,
+        "hdlCholesterol": 58,
+        "bmi": 36.600000000000001,
+        "egfrMlMin": 80,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.067,
+        "ascvd": 0.041,
+        "hf": 0.063
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.06659224852207905,
+        "ascvd": 0.04119340560653605,
+        "hf": 0.06292875596966571
+      }
+    },
+    {
+      "id": "random-186",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 45,
+        "sex": "female",
+        "systolicBpMmHg": 169,
+        "totalCholesterol": 6.83,
+        "hdlCholesterol": 2.07,
+        "bmi": 28.899999999999999,
+        "egfrMlMin": 112,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.173,
+        "ascvd": 0.117,
+        "hf": 0.102
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1732095000215808,
+        "ascvd": 0.1168193893604674,
+        "hf": 0.1017587211533701
+      }
+    },
+    {
+      "id": "random-187",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 47,
+        "sex": "male",
+        "systolicBpMmHg": 163,
+        "totalCholesterol": 289,
+        "hdlCholesterol": 79,
+        "bmi": 27.399999999999999,
+        "egfrMlMin": 102,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.174,
+        "ascvd": 0.115,
+        "hf": 0.104
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.173868016978691,
+        "ascvd": 0.1153602482036223,
+        "hf": 0.1037486518793068
+      }
+    },
+    {
+      "id": "random-188",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 30,
+        "sex": "male",
+        "systolicBpMmHg": 167,
+        "totalCholesterol": 179,
+        "hdlCholesterol": 43,
+        "bmi": 32.100000000000001,
+        "egfrMlMin": 42,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.237,
+        "ascvd": 0.123,
+        "hf": 0.138
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2368696311059452,
+        "ascvd": 0.1228599960094967,
+        "hf": 0.137800042621546
+      }
+    },
+    {
+      "id": "random-189",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 49,
+        "sex": "female",
+        "systolicBpMmHg": 128,
+        "totalCholesterol": 6.21,
+        "hdlCholesterol": 2,
+        "bmi": 29.199999999999999,
+        "egfrMlMin": 82,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.014,
+        "ascvd": 0.01,
+        "hf": 0.008
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.01439117302629274,
+        "ascvd": 0.01032585295357913,
+        "hf": 0.007629232706101433
+      }
+    },
+    {
+      "id": "random-190",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 54,
+        "sex": "female",
+        "systolicBpMmHg": 103,
+        "totalCholesterol": 152,
+        "hdlCholesterol": 70,
+        "bmi": 28.300000000000001,
+        "egfrMlMin": 70,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.291,
+        "ascvd": 0.142,
+        "hf": 0.252
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2907635868349966,
+        "ascvd": 0.1423963492361518,
+        "hf": 0.2515750822716041
+      }
+    },
+    {
+      "id": "random-191",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 58,
+        "sex": "male",
+        "systolicBpMmHg": 151,
+        "totalCholesterol": 272,
+        "hdlCholesterol": 51,
+        "bmi": 31.199999999999999,
+        "egfrMlMin": 75,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.163,
+        "ascvd": 0.124,
+        "hf": 0.08
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1625646930381211,
+        "ascvd": 0.1237720990509912,
+        "hf": 0.08038559355254812
+      }
+    },
+    {
+      "id": "random-192",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 58,
+        "sex": "male",
+        "systolicBpMmHg": 170,
+        "totalCholesterol": 4.06,
+        "hdlCholesterol": 1.17,
+        "bmi": 20.300000000000001,
+        "egfrMlMin": 43,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.541,
+        "ascvd": 0.333,
+        "hf": 0.404
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.541148162089001,
+        "ascvd": 0.3328564999405981,
+        "hf": 0.4040916193549933
+      }
+    },
+    {
+      "id": "random-193",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 53,
+        "sex": "female",
+        "systolicBpMmHg": 166,
+        "totalCholesterol": 202,
+        "hdlCholesterol": 31,
+        "bmi": 30.100000000000001,
+        "egfrMlMin": 139,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.281,
+        "ascvd": 0.184,
+        "hf": 0.109
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2814619174011462,
+        "ascvd": 0.1836972399206048,
+        "hf": 0.1089143204901507
+      }
+    },
+    {
+      "id": "random-194",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 51,
+        "sex": "female",
+        "systolicBpMmHg": 158,
+        "totalCholesterol": 246,
+        "hdlCholesterol": 64,
+        "bmi": 39.100000000000001,
+        "egfrMlMin": 106,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.267,
+        "ascvd": 0.169,
+        "hf": 0.211
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2669947052548308,
+        "ascvd": 0.1694496938129393,
+        "hf": 0.211257870090772
+      }
+    },
+    {
+      "id": "random-195",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 43,
+        "sex": "male",
+        "systolicBpMmHg": 159,
+        "totalCholesterol": 6.07,
+        "hdlCholesterol": 2.54,
+        "bmi": 23.699999999999999,
+        "egfrMlMin": 131,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.022,
+        "ascvd": 0.013,
+        "hf": 0.013
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.02158585573670099,
+        "ascvd": 0.01262275182540651,
+        "hf": 0.0130222113761871
+      }
+    },
+    {
+      "id": "random-196",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 57,
+        "sex": "male",
+        "systolicBpMmHg": 119,
+        "totalCholesterol": 227,
+        "hdlCholesterol": 95,
+        "bmi": 32.299999999999997,
+        "egfrMlMin": 132,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.249,
+        "ascvd": 0.136,
+        "hf": 0.244
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2492487933232592,
+        "ascvd": 0.1359589198721367,
+        "hf": 0.2440431076993019
+      }
+    },
+    {
+      "id": "random-197",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 30,
+        "sex": "female",
+        "systolicBpMmHg": 167,
+        "totalCholesterol": 280,
+        "hdlCholesterol": 100,
+        "bmi": 31.199999999999999,
+        "egfrMlMin": 84,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.015,
+        "ascvd": 0.012,
+        "hf": 0.011
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.01486730979888349,
+        "ascvd": 0.01168099363843839,
+        "hf": 0.01101547465730743
+      }
+    },
+    {
+      "id": "random-198",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 41,
+        "sex": "female",
+        "systolicBpMmHg": 121,
+        "totalCholesterol": 4,
+        "hdlCholesterol": 0.68,
+        "bmi": 20,
+        "egfrMlMin": 133,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.128,
+        "ascvd": 0.07000000000000001,
+        "hf": 0.034
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1276634555286578,
+        "ascvd": 0.07026166567667057,
+        "hf": 0.0337945612392266
+      }
+    },
+    {
+      "id": "random-199",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 76,
+        "sex": "male",
+        "systolicBpMmHg": 165,
+        "totalCholesterol": 157,
+        "hdlCholesterol": 51,
+        "bmi": 23.800000000000001,
+        "egfrMlMin": 35,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.31,
+        "ascvd": 0.163,
+        "hf": 0.212
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3097170952853922,
+        "ascvd": 0.1630382132772129,
+        "hf": 0.2120525260514545
+      }
+    },
+    {
+      "id": "random-200",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 42,
+        "sex": "male",
+        "systolicBpMmHg": 174,
+        "totalCholesterol": 305,
+        "hdlCholesterol": 47,
+        "bmi": 37.100000000000001,
+        "egfrMlMin": 125,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.592,
+        "ascvd": 0.462,
+        "hf": 0.312
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.5921102452486979,
+        "ascvd": 0.4617667015917557,
+        "hf": 0.3124975296525976
+      }
+    },
+    {
+      "id": "random-201",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 71,
+        "sex": "female",
+        "systolicBpMmHg": 171,
+        "totalCholesterol": 6.64,
+        "hdlCholesterol": 1.69,
+        "bmi": 18.800000000000001,
+        "egfrMlMin": 72,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.136,
+        "ascvd": 0.09,
+        "hf": 0.08500000000000001
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1360346769301951,
+        "ascvd": 0.09000514281199259,
+        "hf": 0.08531742007331139
+      }
+    },
+    {
+      "id": "random-202",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 58,
+        "sex": "female",
+        "systolicBpMmHg": 101,
+        "totalCholesterol": 216,
+        "hdlCholesterol": 69,
+        "bmi": 31.399999999999999,
+        "egfrMlMin": 139,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.176,
+        "ascvd": 0.093,
+        "hf": 0.126
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1755788901760886,
+        "ascvd": 0.09328888285149298,
+        "hf": 0.1257698704332329
+      }
+    },
+    {
+      "id": "random-203",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 72,
+        "sex": "male",
+        "systolicBpMmHg": 143,
+        "totalCholesterol": 216,
+        "hdlCholesterol": 85,
+        "bmi": 33.200000000000003,
+        "egfrMlMin": 113,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.155,
+        "ascvd": 0.089,
+        "hf": 0.13
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1547670224009031,
+        "ascvd": 0.08927861536904644,
+        "hf": 0.1296074585638916
+      }
+    },
+    {
+      "id": "random-204",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 45,
+        "sex": "male",
+        "systolicBpMmHg": 167,
+        "totalCholesterol": 6.84,
+        "hdlCholesterol": 0.78,
+        "bmi": 37.700000000000003,
+        "egfrMlMin": 114,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.544,
+        "ascvd": 0.433,
+        "hf": 0.281
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.5435277570369637,
+        "ascvd": 0.4330613400819643,
+        "hf": 0.2809471743498956
+      }
+    },
+    {
+      "id": "random-205",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 65,
+        "sex": "female",
+        "systolicBpMmHg": 146,
+        "totalCholesterol": 209,
+        "hdlCholesterol": 87,
+        "bmi": 34.299999999999997,
+        "egfrMlMin": 98,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.135,
+        "ascvd": 0.074,
+        "hf": 0.116
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1346833365553508,
+        "ascvd": 0.07410014446418617,
+        "hf": 0.1163450831994286
+      }
+    },
+    {
+      "id": "random-206",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 37,
+        "sex": "female",
+        "systolicBpMmHg": 99,
+        "totalCholesterol": 248,
+        "hdlCholesterol": 93,
+        "bmi": 22.899999999999999,
+        "egfrMlMin": 21,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.351,
+        "ascvd": 0.161,
+        "hf": 0.489
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3508239857359096,
+        "ascvd": 0.161388123207524,
+        "hf": 0.4886599737293011
+      }
+    },
+    {
+      "id": "random-207",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 69,
+        "sex": "male",
+        "systolicBpMmHg": 179,
+        "totalCholesterol": 3.39,
+        "hdlCholesterol": 1.21,
+        "bmi": 31.5,
+        "egfrMlMin": 102,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.269,
+        "ascvd": 0.142,
+        "hf": 0.153
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2690805820980852,
+        "ascvd": 0.1416407345357548,
+        "hf": 0.1526779777744445
+      }
+    },
+    {
+      "id": "random-208",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 55,
+        "sex": "male",
+        "systolicBpMmHg": 113,
+        "totalCholesterol": 169,
+        "hdlCholesterol": 86,
+        "bmi": 28.100000000000001,
+        "egfrMlMin": 131,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.159,
+        "ascvd": 0.08400000000000001,
+        "hf": 0.161
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1589343308364801,
+        "ascvd": 0.08424389355960168,
+        "hf": 0.1605398889435389
+      }
+    },
+    {
+      "id": "random-209",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 79,
+        "sex": "female",
+        "systolicBpMmHg": 141,
+        "totalCholesterol": 139,
+        "hdlCholesterol": 90,
+        "bmi": 37,
+        "egfrMlMin": 31,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.319,
+        "ascvd": 0.12,
+        "hf": 0.269
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3185351641056583,
+        "ascvd": 0.1196771558982097,
+        "hf": 0.2685665172932021
+      }
+    },
+    {
+      "id": "random-210",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 57,
+        "sex": "female",
+        "systolicBpMmHg": 157,
+        "totalCholesterol": 4.88,
+        "hdlCholesterol": 1.54,
+        "bmi": 22.899999999999999,
+        "egfrMlMin": 34,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.418,
+        "ascvd": 0.225,
+        "hf": 0.289
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.4180491446272609,
+        "ascvd": 0.2253754534733799,
+        "hf": 0.2886522166078681
+      }
+    },
+    {
+      "id": "random-211",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 59,
+        "sex": "male",
+        "systolicBpMmHg": 119,
+        "totalCholesterol": 181,
+        "hdlCholesterol": 62,
+        "bmi": 38,
+        "egfrMlMin": 76,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.065,
+        "ascvd": 0.035,
+        "hf": 0.054
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.06499912840725658,
+        "ascvd": 0.03538765464307533,
+        "hf": 0.0542711875292894
+      }
+    },
+    {
+      "id": "random-212",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 50,
+        "sex": "male",
+        "systolicBpMmHg": 167,
+        "totalCholesterol": 239,
+        "hdlCholesterol": 73,
+        "bmi": 28.600000000000001,
+        "egfrMlMin": 102,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.522,
+        "ascvd": 0.359,
+        "hf": 0.41
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.5223251500778412,
+        "ascvd": 0.3585395126835393,
+        "hf": 0.4097380747524495
+      }
+    },
+    {
+      "id": "random-213",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 64,
+        "sex": "female",
+        "systolicBpMmHg": 136,
+        "totalCholesterol": 5.85,
+        "hdlCholesterol": 1.16,
+        "bmi": 37.5,
+        "egfrMlMin": 59,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.11,
+        "ascvd": 0.067,
+        "hf": 0.075
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.11030886070715,
+        "ascvd": 0.06663706296153042,
+        "hf": 0.07530946655487389
+      }
+    },
+    {
+      "id": "random-214",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 38,
+        "sex": "female",
+        "systolicBpMmHg": 97,
+        "totalCholesterol": 134,
+        "hdlCholesterol": 90,
+        "bmi": 18.899999999999999,
+        "egfrMlMin": 46,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.151,
+        "ascvd": 0.062,
+        "hf": 0.271
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1507418656616974,
+        "ascvd": 0.06161223545567899,
+        "hf": 0.2712693555246984
+      }
+    },
+    {
+      "id": "random-215",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 53,
+        "sex": "male",
+        "systolicBpMmHg": 134,
+        "totalCholesterol": 193,
+        "hdlCholesterol": 67,
+        "bmi": 21.600000000000001,
+        "egfrMlMin": 40,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.1,
+        "ascvd": 0.051,
+        "hf": 0.079
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.09983506754779155,
+        "ascvd": 0.05110846639465626,
+        "hf": 0.07851779435031975
+      }
+    },
+    {
+      "id": "random-216",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 40,
+        "sex": "male",
+        "systolicBpMmHg": 118,
+        "totalCholesterol": 8.27,
+        "hdlCholesterol": 1.94,
+        "bmi": 23.100000000000001,
+        "egfrMlMin": 130,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.28,
+        "ascvd": 0.192,
+        "hf": 0.142
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2795075344863568,
+        "ascvd": 0.1918889059216938,
+        "hf": 0.1422555171246445
+      }
+    },
+    {
+      "id": "random-217",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 55,
+        "sex": "female",
+        "systolicBpMmHg": 101,
+        "totalCholesterol": 174,
+        "hdlCholesterol": 49,
+        "bmi": 18.600000000000001,
+        "egfrMlMin": 32,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.124,
+        "ascvd": 0.052,
+        "hf": 0.076
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.124140979137537,
+        "ascvd": 0.05201196725250239,
+        "hf": 0.07588404909243318
+      }
+    },
+    {
+      "id": "random-218",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 39,
+        "sex": "female",
+        "systolicBpMmHg": 92,
+        "totalCholesterol": 200,
+        "hdlCholesterol": 47,
+        "bmi": 28.800000000000001,
+        "egfrMlMin": 110,
+        "hasDiabetes": true,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.347,
+        "ascvd": 0.181,
+        "hf": 0.259
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.3471422918851855,
+        "ascvd": 0.1811682293254965,
+        "hf": 0.2585272575688354
+      }
+    },
+    {
+      "id": "random-219",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 50,
+        "sex": "male",
+        "systolicBpMmHg": 169,
+        "totalCholesterol": 7.71,
+        "hdlCholesterol": 1.26,
+        "bmi": 31.199999999999999,
+        "egfrMlMin": 57,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.1,
+        "ascvd": 0.079,
+        "hf": 0.035
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.100289491927233,
+        "ascvd": 0.07897136689635409,
+        "hf": 0.0351048581809416
+      }
+    },
+    {
+      "id": "random-220",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 35,
+        "sex": "male",
+        "systolicBpMmHg": 92,
+        "totalCholesterol": 288,
+        "hdlCholesterol": 80,
+        "bmi": 34,
+        "egfrMlMin": 109,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.113,
+        "ascvd": 0.063,
+        "hf": 0.081
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1127621424684745,
+        "ascvd": 0.0627986490971888,
+        "hf": 0.08148913563705611
+      }
+    },
+    {
+      "id": "random-221",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 74,
+        "sex": "female",
+        "systolicBpMmHg": 139,
+        "totalCholesterol": 225,
+        "hdlCholesterol": 87,
+        "bmi": 33.399999999999999,
+        "egfrMlMin": 102,
+        "hasDiabetes": false,
+        "isCurrentSmoker": true,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.155,
+        "ascvd": 0.08599999999999999,
+        "hf": 0.118
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1545797899251257,
+        "ascvd": 0.08625886226416618,
+        "hf": 0.1181482142251417
+      }
+    },
+    {
+      "id": "random-222",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 38,
+        "sex": "female",
+        "systolicBpMmHg": 153,
+        "totalCholesterol": 8.17,
+        "hdlCholesterol": 2.28,
+        "bmi": 29.699999999999999,
+        "egfrMlMin": 87,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.137,
+        "ascvd": 0.094,
+        "hf": 0.063
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1370868167037291,
+        "ascvd": 0.09445476166587022,
+        "hf": 0.06294891939777643
+      }
+    },
+    {
+      "id": "random-223",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 60,
+        "sex": "male",
+        "systolicBpMmHg": 110,
+        "totalCholesterol": 161,
+        "hdlCholesterol": 47,
+        "bmi": 37.700000000000003,
+        "egfrMlMin": 49,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.07199999999999999,
+        "ascvd": 0.039,
+        "hf": 0.059
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.07163508436727427,
+        "ascvd": 0.03875766788250889,
+        "hf": 0.05876117851198084
+      }
+    },
+    {
+      "id": "random-224",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 33,
+        "sex": "male",
+        "systolicBpMmHg": 120,
+        "totalCholesterol": 257,
+        "hdlCholesterol": 78,
+        "bmi": 20.199999999999999,
+        "egfrMlMin": 101,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.137,
+        "ascvd": 0.08400000000000001,
+        "hf": 0.061
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1371908801439665,
+        "ascvd": 0.08384143920444018,
+        "hf": 0.06130061335023146
+      }
+    },
+    {
+      "id": "random-225",
+      "horizon": "10yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 56,
+        "sex": "female",
+        "systolicBpMmHg": 179,
+        "totalCholesterol": 6.01,
+        "hdlCholesterol": 2.19,
+        "bmi": 35.899999999999999,
+        "egfrMlMin": 52,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.169,
+        "ascvd": 0.104,
+        "hf": 0.179
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.1694383118403577,
+        "ascvd": 0.1038317443317408,
+        "hf": 0.1794600877242493
+      }
+    },
+    {
+      "id": "random-226",
+      "horizon": "30yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 48,
+        "sex": "female",
+        "systolicBpMmHg": 151,
+        "totalCholesterol": 186,
+        "hdlCholesterol": 30,
+        "bmi": 30.699999999999999,
+        "egfrMlMin": 136,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": false,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.441,
+        "ascvd": 0.307,
+        "hf": 0.217
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.4411376139346183,
+        "ascvd": 0.3074989389287139,
+        "hf": 0.2170864963891944
+      }
+    },
+    {
+      "id": "random-227",
+      "horizon": "10yr",
+      "units": "mg/dL",
+      "input": {
+        "ageYears": 73,
+        "sex": "male",
+        "systolicBpMmHg": 159,
+        "totalCholesterol": 167,
+        "hdlCholesterol": 64,
+        "bmi": 29.100000000000001,
+        "egfrMlMin": 76,
+        "hasDiabetes": false,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": false
+      },
+      "expectedRounded": {
+        "total_cvd": 0.222,
+        "ascvd": 0.119,
+        "hf": 0.127
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.2219836945467625,
+        "ascvd": 0.119369605998213,
+        "hf": 0.1266162740254643
+      }
+    },
+    {
+      "id": "random-228",
+      "horizon": "30yr",
+      "units": "mmol/L",
+      "input": {
+        "ageYears": 42,
+        "sex": "male",
+        "systolicBpMmHg": 172,
+        "totalCholesterol": 4.44,
+        "hdlCholesterol": 0.77,
+        "bmi": 34.799999999999997,
+        "egfrMlMin": 127,
+        "hasDiabetes": true,
+        "isCurrentSmoker": false,
+        "onBpMeds": true,
+        "onStatin": true
+      },
+      "expectedRounded": {
+        "total_cvd": 0.527,
+        "ascvd": 0.366,
+        "hf": 0.402
+      },
+      "expectedUnrounded": {
+        "total_cvd": 0.52697315846655,
+        "ascvd": 0.3658972454763889,
+        "hf": 0.4021195541454082
+      }
+    }
+  ]
+}

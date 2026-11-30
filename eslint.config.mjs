@@ -13,6 +13,7 @@ export default tseslint.config(
       "ml/**",
       "coverage/**",
       "reports/**",
+      ".stryker-tmp/**",
     ],
   },
   js.configs.recommended,

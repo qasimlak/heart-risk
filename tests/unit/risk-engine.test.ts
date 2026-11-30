@@ -108,9 +108,15 @@ describe("units and conversions", () => {
   it("rounds half-up matching preventr and guards invalid precision", () => {
     expect(roundHalfUp(0.1235, 3)).toBe(0.124);
     expect(roundHalfUp(0.1234, 3)).toBe(0.123);
+    expect(roundHalfUp(1.5, 0)).toBe(2);
+    expect(roundHalfUp(0.1234567890124, 12)).toBe(0.123456789012);
+    expect(roundHalfUp(-1.235, 3)).toBe(-1.235);
+    expect(roundHalfUp(-1.2355, 3)).toBe(-1.236);
     expect(roundHalfUp(-0.0001, 3)).toBe(0);
     expect(Object.is(roundHalfUp(-0, 3), 0)).toBe(true);
-    expect(() => roundHalfUp(0.5, -1)).toThrow(RangeError);
+    expect(Object.is(roundHalfUp(0, 0), 0)).toBe(true);
+    expect(() => roundHalfUp(0.5, -1)).toThrow(/integer between 0 and 12/);
+    expect(() => roundHalfUp(0.5, 13)).toThrow(RangeError);
     expect(() => roundHalfUp(0.5, 1.5)).toThrow(RangeError);
   });
 });
@@ -148,12 +154,18 @@ describe("eligibility gate (REQ-008)", () => {
       EXPECTED_FILE_SHA256,
     );
 
-    const ok10 = checkPreventEligibility(
-      makeValidInput({ ageYears: 75 }),
-      "10yr",
-      model,
-    );
+    const ok10 = checkPreventEligibility(makeValidInput({ ageYears: 79 }));
     expect(ok10.eligible).toBe(true);
+    if (ok10.eligible) {
+      expect(ok10.horizon).toBe("10yr");
+      expect(ok10.input.hasExistingCvd).toBe(false);
+    }
+
+    const ok30WithoutModel = checkPreventEligibility(
+      makeValidInput({ ageYears: 59 }),
+      "30yr",
+    );
+    expect(ok30WithoutModel.eligible).toBe(true);
 
     const okMmol = checkPreventEligibility(
       makeValidInput({
@@ -174,7 +186,7 @@ describe("eligibility gate (REQ-008)", () => {
     }
   });
 
-  it("returns not_applicable with clear codes for every ineligible condition", async () => {
+  it("returns not_applicable with clear codes and messages for every ineligible condition", async () => {
     const model = await loadVerifiedModelPackage(RAW_MODEL_JSON);
 
     const cvd = checkPreventEligibility(
@@ -185,35 +197,43 @@ describe("eligibility gate (REQ-008)", () => {
     expect(cvd.eligible).toBe(false);
     if (!cvd.eligible) {
       expect(cvd.status).toBe("not_applicable");
-      expect(cvd.reasons.map((r) => r.code)).toContain("EXISTING_CVD");
+      expect(cvd.reasons[0]?.code).toBe("EXISTING_CVD");
+      expect(cvd.reasons[0]?.field).toBe("hasExistingCvd");
+      expect(cvd.reasons[0]?.message).toContain("primary prevention");
     }
 
     const tooYoung = checkPreventEligibility(
-      makeValidInput({ ageYears: 25 }),
+      makeValidInput({ ageYears: 29 }),
       "10yr",
     );
     expect(tooYoung.eligible).toBe(false);
     if (!tooYoung.eligible) {
-      expect(tooYoung.reasons.map((r) => r.code)).toContain("AGE_TOO_LOW");
+      expect(tooYoung.reasons[0]?.code).toBe("AGE_TOO_LOW");
+      expect(tooYoung.reasons[0]?.field).toBe("ageYears");
+      expect(tooYoung.reasons[0]?.message).toContain("30");
     }
 
     const tooOld10 = checkPreventEligibility(
-      makeValidInput({ ageYears: 82 }),
+      makeValidInput({ ageYears: 80 }),
       "10yr",
     );
     expect(tooOld10.eligible).toBe(false);
     if (!tooOld10.eligible) {
-      expect(tooOld10.reasons.map((r) => r.code)).toContain("AGE_TOO_HIGH");
+      expect(tooOld10.reasons[0]?.code).toBe("AGE_TOO_HIGH");
+      expect(tooOld10.reasons[0]?.message).toContain("10-year");
+      expect(tooOld10.reasons[0]?.message).toContain("79");
     }
 
     const tooOld30 = checkPreventEligibility(
-      makeValidInput({ ageYears: 65 }),
+      makeValidInput({ ageYears: 60 }),
       "30yr",
       model,
     );
     expect(tooOld30.eligible).toBe(false);
     if (!tooOld30.eligible) {
-      expect(tooOld30.reasons.map((r) => r.code)).toContain("AGE_TOO_HIGH");
+      expect(tooOld30.reasons[0]?.code).toBe("AGE_TOO_HIGH");
+      expect(tooOld30.reasons[0]?.message).toContain("30-year");
+      expect(tooOld30.reasons[0]?.message).toContain("59");
     }
 
     const badBiomarkers = checkPreventEligibility(
@@ -229,25 +249,31 @@ describe("eligibility gate (REQ-008)", () => {
     );
     expect(badBiomarkers.eligible).toBe(false);
     if (!badBiomarkers.eligible) {
-      const codes = badBiomarkers.reasons.map((r) => r.code);
-      expect(codes).toContain("SBP_OUT_OF_RANGE");
-      expect(codes).toContain("TOTAL_CHOL_OUT_OF_RANGE");
-      expect(codes).toContain("HDL_CHOL_OUT_OF_RANGE");
-      expect(codes).toContain("BMI_OUT_OF_RANGE");
-      expect(codes).toContain("EGFR_OUT_OF_RANGE");
+      const byCode = new Map(badBiomarkers.reasons.map((r) => [r.code, r]));
+      expect(byCode.get("SBP_OUT_OF_RANGE")?.message).toContain("mmHg");
+      expect(byCode.get("TOTAL_CHOL_OUT_OF_RANGE")?.message).toContain(
+        "Total cholesterol",
+      );
+      expect(byCode.get("HDL_CHOL_OUT_OF_RANGE")?.message).toContain(
+        "HDL cholesterol",
+      );
+      expect(byCode.get("BMI_OUT_OF_RANGE")?.message).toContain("Body mass");
+      expect(byCode.get("EGFR_OUT_OF_RANGE")?.message).toContain("eGFR");
     }
 
-    const invertedChol = checkPreventEligibility(
+    const equalChol = checkPreventEligibility(
       makeValidInput({
-        totalCholesterol: { value: 135, unit: "mg/dL" },
-        hdlCholesterol: { value: 4.0, unit: "mmol/L" },
+        totalCholesterol: { value: 50, unit: "mmol/L" },
+        hdlCholesterol: { value: 50, unit: "mmol/L" },
       }),
     );
-    expect(invertedChol.eligible).toBe(false);
-    if (!invertedChol.eligible) {
-      expect(invertedChol.reasons.map((r) => r.code)).toContain(
-        "HDL_NOT_LOWER_THAN_TOTAL",
+    expect(equalChol.eligible).toBe(false);
+    if (!equalChol.eligible) {
+      const hdlIssue = equalChol.reasons.find(
+        (r) => r.code === "HDL_NOT_LOWER_THAN_TOTAL",
       );
+      expect(hdlIssue?.field).toBe("hdlCholesterol");
+      expect(hdlIssue?.message).toContain("lower than total cholesterol");
     }
   });
 });
@@ -316,8 +342,40 @@ describe("PREVENT prediction and factor ranking", () => {
         }
       }
 
-      const smokingFactor = factors.find((f) => f.id === "smoking");
+      const byId = new Map(factors.map((f) => [f.id, f]));
+      expect(byId.get("systolic_bp")?.label).toBe("Systolic blood pressure");
+      expect(byId.get("systolic_bp")?.category).toBe("modifiable");
+      expect(byId.get("non_hdl_cholesterol")?.label).toBe(
+        "Non-HDL cholesterol",
+      );
+      expect(byId.get("non_hdl_cholesterol")?.category).toBe("modifiable");
+      expect(byId.get("hdl_cholesterol")?.label).toBe("HDL cholesterol");
+      expect(byId.get("bmi")?.label).toBe("Body mass index (BMI)");
+      expect(byId.get("diabetes")?.label).toBe("Diabetes history");
+      expect(byId.get("diabetes")?.category).toBe("clinical");
+      expect(byId.get("egfr")?.label).toBe("Kidney function (eGFR)");
+      expect(byId.get("egfr")?.category).toBe("clinical");
+      expect(byId.get("age")?.label).toBe("Age");
+      expect(byId.get("age")?.category).toBe("non_modifiable");
+
+      const smokingFactor = byId.get("smoking");
+      expect(smokingFactor?.label).toBe("Smoking status");
+      expect(smokingFactor?.category).toBe("modifiable");
       expect(smokingFactor?.direction).toBe("increases_risk");
+      expect(smokingFactor?.logOddsDelta).toBeGreaterThan(0);
+      expect(smokingFactor?.riskDeltaPercentagePoints).toBe(
+        roundHalfUp((smokingFactor?.riskDelta ?? 0) * 100, 1),
+      );
+
+      expect(res10Low.outcomes.total_cvd.riskPercentRounded).toBe(
+        roundHalfUp(res10Low.outcomes.total_cvd.risk * 100, 1),
+      );
+      const protectiveHdl = res10Low.outcomes.total_cvd.factors.find(
+        (f) => f.id === "age",
+      );
+      expect(protectiveHdl?.direction).toBe("decreases_risk");
+      expect(protectiveHdl?.riskDelta).toBeLessThan(0);
+      expect(protectiveHdl?.logOddsDelta).toBeLessThan(0);
 
       const hdlDirect = predictPreventOutcome(
         model,
@@ -358,14 +416,33 @@ describe("PREVENT prediction and factor ranking", () => {
     const res = estimatePreventRisk(model, baselineFemale);
     expect(res.eligible).toBe(true);
     if (res.eligible) {
+      const ids = res.outcomes.total_cvd.factors.map((f) => f.id);
+      expect(ids).toEqual([
+        "age",
+        "bmi",
+        "diabetes",
+        "egfr",
+        "hdl_cholesterol",
+        "non_hdl_cholesterol",
+        "smoking",
+        "systolic_bp",
+      ]);
       expect(
         res.outcomes.total_cvd.factors.every((f) => f.direction === "neutral"),
       ).toBe(true);
     }
 
     expect(logisticProbability(0)).toBe(0.5);
+    expect(logisticProbability(-2)).toBeCloseTo(
+      Math.exp(-2) / (1 + Math.exp(-2)),
+      12,
+    );
+    expect(logisticProbability(2)).toBeCloseTo(
+      Math.exp(2) / (1 + Math.exp(2)),
+      12,
+    );
     expect(logisticProbability(-5000)).toBe(0);
     expect(logisticProbability(5000)).toBe(1);
-    expect(() => logisticProbability(Number.NaN)).toThrow(RangeError);
+    expect(() => logisticProbability(Number.NaN)).toThrow(/must be finite/);
   });
 });

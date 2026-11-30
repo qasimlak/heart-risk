@@ -24,7 +24,7 @@ Each entry records:
 - **Independent reference implementation**: R package `preventr` `0.12.2` (MIT licence). <https://cran.r-project.org/web/packages/preventr/>
 - **Version / date retrieved**: `preventr` `0.12.2` retrieved `2026-11-30`; exported `prevent-base-v1.0.0.json` (`aha-prevent-base` `1.0.0`).
 - **Licence**: Open publication; `preventr` reference package is MIT.
-- **Checksum**: `prevent-base-v1.0.0.json` file SHA-256 `148ab7b28bb5b317d13675e33e50590b1a3dfef1b620feb5255679e6ac3b29dd` (canonical payload SHA-256 `5f63a9b65a71108df0a28df966e1576701a9530751663104415bda8b6732163f`).
+- **Checksum**: `prevent-base-v1.0.0.json` file SHA-256 `148ab7b28bb5b317d13675e33e50590b1a3dfef1b620feb5255679e6ac3b29dd` (canonical payload SHA-256 `5f63a9b65a71108df0a28df966e1576701a9530751663104415bda8b6732163f`); parity reference fixture `tests/parity/fixtures/preventr-reference.json` SHA-256 `83d18ad58b1c53c4deb90b5035b4acca5cc196d0ed906a61e2424a35c80de519`.
 - **Use**: Version 1 risk engine (10-year and 30-year base models for `total_cvd`, `ascvd`, and `hf`).
 - **Attribution**: Cite the primary paper and note `preventr` verification in the Method page and model card (`ml/models/prevent-base-v1.0.0.model-card.md`).
 

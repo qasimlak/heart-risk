@@ -54,16 +54,8 @@ export function feetInchesToCm(feet: number, inches: number): number {
 
 export function cmToFeetInches(cm: number): { feet: number; inches: number } {
   const totalInches = cm / INCHES_TO_CM;
-  let feet = Math.floor(totalInches / 12);
-  let inches = totalInches - feet * 12;
-
-  if (inches >= 12) {
-    feet += 1;
-    inches -= 12;
-  } else if (inches < 0) {
-    feet -= 1;
-    inches += 12;
-  }
+  const feet = Math.floor(totalInches / 12);
+  const inches = totalInches - feet * 12;
 
   return {
     feet,
