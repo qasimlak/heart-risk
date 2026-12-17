@@ -75,7 +75,7 @@ and their current status. It is updated by pull request referencing an issue.
 
 | # | Task | Status |
 |---|---|---|
-| 3.1 | Accessibility scans (`axe-core`) and keyboard-only flows | [ ] |
+| 3.1 | Accessibility scans (`axe-core`) and keyboard-only flows | [x] |
 | 3.2 | Visual regression baseline (`360`, `768`, `1440 px`; light & dark) | [ ] |
 | 3.3 | Performance budgets enforced via Lighthouse CI | [ ] |
 | 3.4 | Security headers and strict CSP verified | [ ] |

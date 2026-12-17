@@ -167,7 +167,12 @@ export function ResultView({ initialRecord }: ResultViewProps) {
           horizonYears={horizonYears}
         />
 
-        <div className="table-wrap">
+        <div
+          className="table-wrap"
+          tabIndex={0}
+          role="region"
+          aria-label="PREVENT base outcomes"
+        >
           <table className="data-table">
             <thead>
               <tr>
@@ -304,7 +309,12 @@ export function ResultView({ initialRecord }: ResultViewProps) {
           </button>
         </div>
 
-        <div className="table-wrap">
+        <div
+          className="table-wrap"
+          tabIndex={0}
+          role="region"
+          aria-label="PREVENT base outcomes"
+        >
           <table className="data-table tabular-nums">
             <tbody>
               <tr>

@@ -26,7 +26,7 @@ test.describe("result page layout (REQ-021)", () => {
       name: /out of 100 people estimated/i,
     });
     await expect(iconArray).toBeVisible();
-    await expect(iconArray.locator("svg")).toHaveCount(100);
+    await expect(iconArray.locator("[data-person-index]")).toHaveCount(100);
 
     const factorsHeading = page.getByRole("heading", {
       name: "What influenced this estimate",

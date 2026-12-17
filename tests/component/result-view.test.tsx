@@ -117,7 +117,7 @@ describe("ResultView component (REQ-008, REQ-009, REQ-014, REQ-015, REQ-021)", (
     const arrayEl = screen.getByRole("img", {
       name: /out of 100 people estimated/i,
     });
-    expect(arrayEl.querySelectorAll("svg")).toHaveLength(100);
+    expect(arrayEl.querySelectorAll("[data-person-index]")).toHaveLength(100);
 
     // Verify ranked factors & safe educational links
     expect(

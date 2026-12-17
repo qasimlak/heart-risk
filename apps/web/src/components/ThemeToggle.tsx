@@ -82,7 +82,7 @@ export function ThemeToggle() {
       type="button"
       className="btn btn-secondary btn-sm"
       onClick={handleCycle}
-      aria-label={`Switch colour theme (currently ${preference})`}
+      aria-label={`${labelFor(preference)} — switch colour theme`}
     >
       {labelFor(preference)}
     </button>

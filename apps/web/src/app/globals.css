@@ -146,7 +146,6 @@ ol {
   align-items: center;
   padding: var(--space-2) var(--space-3);
   border-radius: var(--radius-sm);
-  transition: background-color var(--motion-duration-fast) var(--motion-easing);
 }
 
 .nav-link:hover {
@@ -207,9 +206,6 @@ ol {
   cursor: pointer;
   text-decoration: none;
   border: 1px solid transparent;
-  transition:
-    background-color var(--motion-duration-fast) var(--motion-easing),
-    border-color var(--motion-duration-fast) var(--motion-easing);
 }
 
 .btn-primary {
@@ -501,9 +497,6 @@ ol {
 }
 
 .icon-array {
-  display: grid;
-  grid-template-columns: repeat(10, minmax(0, 1fr));
-  gap: var(--space-1);
   max-width: 340px;
   padding: var(--space-3);
   border: 1px solid var(--color-border);
@@ -511,12 +504,10 @@ ol {
   background-color: var(--color-surface-subtle);
 }
 
-.icon-person {
+.icon-array__svg {
   width: 100%;
   height: auto;
-  max-width: 24px;
   display: block;
-  margin: 0 auto;
 }
 
 .icon-person--highlighted {
