@@ -77,9 +77,10 @@ jobs:
 
       - name: Fail if any .pkl file exists
         run: |
-          if find . -name "*.pkl" | grep -q .; then
+          pkl_files="$(find . -name "*.pkl")"
+          if [ -n "$pkl_files" ]; then
             echo "ERROR: .pkl files found. Use JSON + checksum instead."
-            find . -name "*.pkl"
+            printf '%s\n' "$pkl_files"
             exit 1
           fi
           echo "OK: no .pkl files found."
