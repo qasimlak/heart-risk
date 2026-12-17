@@ -23,7 +23,7 @@ Update this table in the same pull request that adds or changes a test.
 | REQ-008 | Eligibility gate shows "not applicable" outside valid age range | `tests/unit/risk-engine.test.ts`, `tests/component/result-view.test.tsx`, `tests/e2e/eligibility.spec.ts` | Unit / Component / E2E | [x] Active (Phase 2) |
 | REQ-009 | Result wording uses "estimate" not "diagnosis" | `tests/unit/web-model-parity.test.ts`, `tests/component/result-view.test.tsx`, `tests/e2e/result-wording.spec.ts` | Static / Component / E2E | [x] Active (Phase 2) |
 | REQ-010 | Emergency notice appears on every page | `tests/unit/web-model-parity.test.ts`, `tests/e2e/emergency-notice.spec.ts` | Unit / E2E | [x] Active (Phase 2) |
-| REQ-011 | No serious or critical accessibility issues on any page | `tests/a11y/` | Accessibility | [ ] Phase 3 |
+| REQ-011 | No serious or critical accessibility issues on any page | `tests/a11y/accessibility.spec.ts` | Accessibility | [x] Active (Phase 3) |
 | REQ-012 | LCP <= 2.5 s, CLS <= 0.1, INP <= 200 ms on mid-range phone | `tests/perf/` | Performance | [ ] Phase 3 |
 | REQ-013 | Strict CSP with no inline scripts | `tests/security/headers.spec.ts` | Security | [ ] Phase 3 |
 | REQ-014 | Model version and last review date shown in every result | `tests/component/result-view.test.tsx`, `tests/e2e/result-metadata.spec.ts` | Component / E2E | [x] Active (Phase 2) |

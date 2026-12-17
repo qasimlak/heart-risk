@@ -54,7 +54,12 @@ export default function MethodPage() {
 
       <section className="card stack-md">
         <h2>Eligibility and validated bounds</h2>
-        <div className="table-wrap">
+        <div
+          className="table-wrap"
+          tabIndex={0}
+          role="region"
+          aria-label="Eligibility and validated bounds"
+        >
           <table className="data-table">
             <thead>
               <tr>

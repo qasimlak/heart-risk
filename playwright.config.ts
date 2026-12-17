@@ -3,6 +3,7 @@ import { defineConfig, devices } from "@playwright/test";
 export default defineConfig({
   testDir: "./tests",
   testMatch: [
+    "a11y/**/*.spec.ts",
     "e2e/**/*.spec.ts",
     "security/**/*.spec.ts",
     "visual/**/*.spec.ts",
